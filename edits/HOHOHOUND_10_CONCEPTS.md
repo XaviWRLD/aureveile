@@ -3,7 +3,7 @@
 6 × 3-2-1 blanket tease (concepts 1–6) + 4 × other proven hooks (concepts 7–10). All 12–16 s, 9:16.
 Every image/video prompt below ends with **[QUALITY]**, which means: paste this block at the end of the prompt:
 
-> **[QUALITY]** Real candid iPhone footage/photo, natural imperfect light, real skin and fur texture, ordinary real home, not CGI, not studio. The dog is happy, relaxed and clearly enjoying it: soft eyes, open-mouth smile, wagging tail, warm and cosy. The costume looks premium and fitted: thick soft plush fleece, neat stitching, rich vibrant saturated colours, shiny metallic gold glitter star, full round bright pom-poms, hood snug on the head, ruffled tiers covering back and chest. No lights on the costume. No text.
+> **[QUALITY]** Real candid iPhone footage/photo, natural imperfect light, real skin and fur texture, ordinary real home, not CGI, not studio. The dog is happy, relaxed and clearly enjoying it: soft eyes, open-mouth smile, wagging tail, warm and cozy. The costume looks premium and fitted: thick soft plush fleece, neat stitching, rich vibrant saturated colors, shiny metallic gold glitter star, full round bright pom-poms, hood snug on the head, ruffled tiers covering back and chest. No lights on the costume. No text.
 
 **Costumes:** TREE-G = green Christmas Tree (ref: green flat lay), TREE-R = red Christmas Tree (ref: red flat lay), SANTA = Santa Piggyback (ref: Santa supplier photo).
 **3-2-1 mechanics (concepts 1–6):** low static camera at knee height, 3/4 angle; the dog fully hidden under a blanket draped like a cone; one hand from the left edge flicks the hem up 3× (only darkness, never paws); voice: "Three… two… one!"; blanket yanked up and away; reveal on the music drop (≈3.4 s after we trim the pause); then the middle + payoff.
@@ -53,12 +53,12 @@ Every image/video prompt below ends with **[QUALITY]**, which means: paste this 
 - **Image B:** Same bedroom/angle. A happy apricot Maltipoo puppy sits facing camera in the red Christmas tree costume exactly like the reference. [QUALITY]
 - **Video (10 s):** 0–3 s a young woman in Christmas pyjamas sits up in bed, sees the puppy, screams with joy, hands over mouth. HARD CUT. 3–6.5 s the puppy jumps onto the bed into her arms, she laughs. HARD CUT. 6.5–10 s the couple lies in bed taking a selfie with the puppy in the costume between them. [QUALITY]
 
-## 5 · "My Husky when he realised it's Christmas 😂"  (3-2-1, big dog)
+## 5 · "My Husky when he realized it's Christmas 😂"  (3-2-1, big dog)
 - **ICP:** big-dog owners, husky fans (huge on Reels). **Dog:** Siberian Husky. **Costume:** SANTA (Nordic Knit).
 - **Setting & blanket:** snowy backyard deck; huge red-and-black buffalo-check blanket over a BIG lump.
 - **Shots:** 3-2-1 on a big lump → reveal: husky in Santa Piggyback "talks/howls" on the drop → zoomies in the snow with the plush Santa bouncing → husky lies in the snow grinning, Santa still riding.
 - **Music:** *Christmas (Baby Please Come Home)* from the intro, hit on the reveal. **Why:** husky "talking" = comments and shares.
-- **FB:** My Husky when he realised it's Christmas 😂🎅 / He hasn't stopped singing since. Send help. / Comment "SANTA" and I'll send you the link 🎁 / #husky #siberianhusky #christmasdog #dogcostume
+- **FB:** My Husky when he realized it's Christmas 😂🎅 / He hasn't stopped singing since. Send help. / Comment "SANTA" and I'll send you the link 🎁 / #husky #siberianhusky #christmasdog #dogcostume
 - **Image A:** Low static iPhone shot at knee height, 3/4 angle, vertical, a snowy wooden backyard deck, pine trees, overcast winter light. A large dog fully hidden under a big red-and-black buffalo-check fleece blanket draped like a tall cone, hem in the snow. A man's hand in a black puffer-jacket sleeve enters from the left pinching the hem. [QUALITY]
 - **Image B:** Same deck/angle. A happy Siberian Husky with blue eyes sits facing camera, mouth open mid-howl, wearing the Santa Piggyback costume exactly like the reference (Nordic-knit cape, antler hood, plush Santa riding on its back holding gold reins). [QUALITY]
 - **Video (10 s):** 0–3.5 s low tracking shot, the husky does zoomies through deep snow, the plush Santa bouncing like a rider. HARD CUT. 3.5–6.5 s the husky "talks" to the camera, head tilted, snowflakes falling. HARD CUT. 6.5–10 s it flops on its back in the snow, grinning, the plush Santa still on top. [QUALITY]
@@ -70,7 +70,7 @@ Every image/video prompt below ends with **[QUALITY]**, which means: paste this 
 - **Music:** *Jingle Bell Rock* style upbeat (in-app) or *Sleigh Ride*. **Why:** relatable work humour; "office dog" content shares well.
 - **FB:** Brought my dog to the office Christmas party 🎄😂 / Productivity: 0%. Morale: 1000%. / Comment "TREE" and I'll send you the link 🎁 / #officedog #beagle #christmasdog #dogcostume
 - **Image A:** Low static iPhone shot at knee height, 3/4 angle, vertical, an open-plan office decorated for Christmas, a small tree, desks with monitors, office chairs, grey carpet. A dog fully hidden under a navy fleece throw draped like a cone on the carpet. A woman's hand in a white blouse sleeve enters from the left pinching the hem. [QUALITY]
-- **Image B:** Same office/angle. A happy tricolour Beagle sits facing camera, tongue out, in the green Christmas tree costume exactly like the reference. [QUALITY]
+- **Image B:** Same office/angle. A happy tricolor Beagle sits facing camera, tongue out, in the green Christmas tree costume exactly like the reference. [QUALITY]
 - **Video (10 s):** 0–3.5 s the beagle trots happily between office desks, star bobbing, a coworker turns in her chair. HARD CUT. 3.5–6.5 s a group of coworkers stand up laughing and cheering, one films on her phone. HARD CUT. 6.5–10 s the beagle sits on an office chair at a desk in front of a monitor, looking proud. [QUALITY]
 
 ---
@@ -80,7 +80,7 @@ Every image/video prompt below ends with **[QUALITY]**, which means: paste this 
 - **Shots (one 15 s generation, 720p):** 0–3 s dog's-eye low POV moving through a living room toward the tree, family's legs and hands reaching down → 3–7 s hands slip the costume on (puppy happy, wiggling) → 7–11 s the puppy sees itself in a full-length mirror, tilts its head, tail wagging furiously (hook payoff) → 11–15 s it trots to the tree and sits under it like a tiny tree.
 - **Music:** *All I Want for Christmas* from the intro. **Why:** POV + mirror moment = rewatch.
 - **FB:** POV: it's your first Christmas as a dog 🥹🎄 / The mirror moment got me 😭 / Comment "TREE" and I'll send you the link 🎁 / #puppy #toypoodle #christmasdog #dogcostume
-- **Video (15 s, 720p, refs: green flat lay):** Real handheld iPhone footage, vertical, four shots with hard cuts, a cosy family living room with a lit tree. 0–3 s: very low dog's-eye view moving across the rug toward the tree, family members' legs and hands reaching down to pet. HARD CUT. 3–7 s: hands gently slip the green Christmas tree costume (exactly like the reference) onto a happy apricot toy poodle puppy who wiggles with joy. HARD CUT. 7–11 s: the puppy sees itself in a full-length mirror, tilts its head, tail wagging furiously. HARD CUT. 11–15 s: it trots to the Christmas tree and sits under it like a tiny matching tree. [QUALITY]
+- **Video (15 s, 720p, refs: green flat lay):** Real handheld iPhone footage, vertical, four shots with hard cuts, a cozy family living room with a lit tree. 0–3 s: very low dog's-eye view moving across the rug toward the tree, family members' legs and hands reaching down to pet. HARD CUT. 3–7 s: hands gently slip the green Christmas tree costume (exactly like the reference) onto a happy apricot toy poodle puppy who wiggles with joy. HARD CUT. 7–11 s: the puppy sees itself in a full-length mirror, tilts its head, tail wagging furiously. HARD CUT. 11–15 s: it trots to the Christmas tree and sits under it like a tiny matching tree. [QUALITY]
 - **Credits:** ≈ 105 (15 s 720p, no images needed).
 
 ## 8 · "Day 1 vs Day 25 of the Santa costume 😂"  (before/after hook)
@@ -124,6 +124,6 @@ Every image/video prompt below ends with **[QUALITY]**, which means: paste this 
 | 9 | #7 POV first Christmas | Cute, mirror moment |
 | 10 | #6 Office party | Fun, more niche |
 
-**Posting (1–2/day, 18:30 & 21:30 Malta time):** Day 1: #1, #8 · Day 2: #2, #10 · Day 3: #3, #5 · Day 4: #4, #9 · Day 5: #7, #6.
+**Posting (US audience, 1–2/day): schedule for US prime time 7–9 pm ET = 01:00–03:00 Malta, or US lunch 12–2 pm ET = 18:00–20:00 Malta.** Day 1: #1, #8 · Day 2: #2, #10 · Day 3: #3, #5 · Day 4: #4, #9 · Day 5: #7, #6.
 
 **Credits:** 6 × 3-2-1 ≈ 6 × 99 = 594 · #7 ≈ 105 · #8 ≈ 105 · #9 ≈ 84 · #10 ≈ 105 → **≈ 993 credits total** (balance 5,590). Cheaper option: make #7–#10 at 10 s instead of 12–15 s (≈ 70 each) → ≈ 874.
