@@ -10,7 +10,8 @@ os.makedirs(TMP, exist_ok=True)
 src, out, segs, caps = sys.argv[1:5]; ty = int(sys.argv[5]) if len(sys.argv) > 5 else 300
 segs = [tuple(map(float, s.split("-"))) for s in segs.split(",")]
 dur = sum(b - a for a, b in segs)
-LOOK = "eq=contrast=0.98:saturation=0.93:gamma=1.02,noise=alls=6:allf=t,unsharp=3:3:0.2"
+LOOK = ("eq=contrast=1.05:saturation=1.22:gamma=0.98,colorbalance=rs=0.03:gs=0.0:bs=-0.03:rm=0.02:bm=-0.02,vibrance=intensity=0.25,noise=alls=4:allf=t,unsharp=5:5:0.45"
+        if os.environ.get("LOOK") == "vivid" else "eq=contrast=0.98:saturation=0.93:gamma=1.02,noise=alls=6:allf=t,unsharp=3:3:0.2")   # LOOK=vivid: richer, saturated costume colours
 fc = [f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[s{i}]" for i, (a, b) in enumerate(segs)]
 fc.append("".join(f"[s{i}]" for i in range(len(segs))) + f"concat=n={len(segs)}:v=1:a=0,{LOOK}[v0]")
 ins = []; cur = "[v0]"
