@@ -74,3 +74,9 @@ FB: Why is Santa moving on his own?? 😳🎅 / Every Golden owner needs this �
 **Production order:** #2 → #1 → #3 → #6 → #5 → #10 → #8 → #4 → #7 → #9.
 **Posting:** 1–2/day, US prime time 7–9 pm ET (schedule 01:00–03:00 Malta) or US lunch 12–2 pm ET (18:00–20:00 Malta). Never two blanket reveals back to back.
 **Budget:** ≈ 99 per video (3-2-1: images 6 + Genjutsu 480p 18 + Seedance 720p 70 + Topaz 5; others: images 6 + Seedance 720p 70–105) → **≈ 1,000 credits for all 10** (balance 5,590).
+
+---
+## Produced 29 Nov 2026 (edits/hohohound/top3/, 314 credits for all 3)
+- HoHoHound_321_TreeThatMoved.mp4 – #2 · Christmas (Baby Please Come Home) from the intro, "Three… two… one!" voice
+- HoHoHound_321_DogMom_Yorkie.mp4 – #1 · Sleigh Ride from the intro, "Three… two… one!" voice
+- HoHoHound_GiftBag_NothingThisChristmas.mp4 – #3 · All I Want for Christmas ("I don't want a lot…" lands on the pop-out)
