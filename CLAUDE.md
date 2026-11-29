@@ -22,6 +22,8 @@
 ## HoHoHound (hohohound.shop)
 - 27 Nov 2026: store switched to English + USD (theme "HoHoHound – English" live; old German theme kept unpublished). Prices (28 Nov): Santa Piggyback $49.95 (compare $69.95), Christmas Tree $29.95 (compare $59.95). Bundle: 15% off 2+ on page and at checkout (matching). Header "Christmas Sale" bar counts down to LA midnight daily.
 - The old myHeatedGloves FB page is now "HoHoHound English". HoHoHound is NOT sold at Target – never claim it.
+- Costume quality (user feedback 29 Nov 2026): the costume must look premium, not cheap. 480p + Topaz upscale (59 cr/video) made the costume look cheap → generate costume shots at 720p minimum. Reveal/reference images must show the costume fitted properly (hood on the head, ruffled tiers covering the body, thick plush fleece, neat stitching, crisp gold star, full round pom-poms) – reject any reference where it hangs loose or sideways before animating. Real costume: colourful pom-poms, plain green ruffles, no lights, no white trim.
+- Winning format: 3-2-1 blanket tease (Genjutsu motion transfer of the viral clip's hand timing onto our own new scene) + spoken "Three… two… one!" + reveal on the music drop + family reaction. "Wait for grandma's reaction" (grey blanket, golden puppy) hit 1.2K IG views in 2 h.
 
 ## Content
 - Facebook Reels perform best (474k-view winner). Facebook captions: story-style, specific ICP, "Tag them 👇 Link in comments", max 4 Facebook-relevant hashtags (no TikTok tags like #TikTokMadeMeBuyIt).
