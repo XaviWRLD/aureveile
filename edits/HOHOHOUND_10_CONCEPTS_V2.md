@@ -40,7 +40,7 @@ Every prompt ends with **[QUALITY]** (see `HOHOHOUND_10_CONCEPTS.md`).
 | ① | ② | ③ | ④ | ⑤ | ⑥ | ⑦ |
 |---|---|---|---|---|---|---|
 | Blanket cone in a front hallway, party noise, ugly-sweater legs walking past | Drop on *Mambo No. 5* | 4 shots | Cavapoo trots into the party straight at camera | Guests in ugly sweaters crowd round, phones up, cheering | Cavapoo (green) + host's Frenchie (red) "win" the contest on the sofa | "Ugly sweater party people 😂" |
-**Video prompt (10 s):** 0–3.5 s the happy Cavapoo in the green tree costume trots straight toward the low camera into a living room party, star bouncing. HARD CUT. 3.5–6.5 s guests in colourful ugly Christmas sweaters crowd round laughing and filming on phones. HARD CUT. 6.5–10 s the Cavapoo in green and a French Bulldog in red sit on the sofa while guests applaud them like contest winners. [QUALITY]
+**Video prompt (10 s):** 0–3.5 s the happy Cavapoo in the green tree costume trots straight toward the low camera into a living room party, star bouncing. HARD CUT. 3.5–6.5 s guests in colorful ugly Christmas sweaters crowd round laughing and filming on phones. HARD CUT. 6.5–10 s the Cavapoo in green and a French Bulldog in red sit on the sofa while guests applaud them like contest winners. [QUALITY]
 **FB:** Dress code: ugly sweaters. My dog: 🎄😂 / She won. Obviously. / Comment "TREE" and I'll send you the link 🎁 / #uglysweaterparty #cavapoo #christmasdog #dogcostume
 
 ### 5 · "Santa brought his own Santa 😂🎅" – Golden on a Santa-photo set
