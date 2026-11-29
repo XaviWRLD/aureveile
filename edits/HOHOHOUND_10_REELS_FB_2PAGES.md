@@ -8,8 +8,8 @@ The videos are the 10 MP4s from `HoHoHound_10_Reels_part1.zip` + `part2.zip` (al
 
 | # | When (Malta time, CET) | US East | Page | Action | File |
 |---|---|---|---|---|---|
-| 1 | **Now** (Sun 29 Nov ~20:40) | 14:40 | A | **Publish now** | 01_321_TreeThatMoved.mp4 |
-| 2 | **Now** (Sun 29 Nov ~20:40) | 14:40 | B | **Publish now** | 02_GiftBag_NothingThisChristmas.mp4 |
+| 1 | **Now** (Sun 29 Nov ~21:30) | 15:30 | A | **Publish now** | 01_321_TreeThatMoved.mp4 |
+| 2 | **Now** (Sun 29 Nov ~21:30) | 15:30 | B | **Publish now** | 02_GiftBag_NothingThisChristmas.mp4 |
 | 3 | Mon 30 Nov **13:00** | 07:00 | A | Schedule | 03_321_DogMom_Yorkie.mp4 |
 | 4 | Mon 30 Nov **13:00** | 07:00 | B | Schedule | 04_SantaMovingGolden.mp4 |
 | 5 | Mon 30 Nov **17:00** | 11:00 | A | Schedule | 05_321_GrandpaSaidNo.mp4 |
