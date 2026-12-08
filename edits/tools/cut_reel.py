@@ -17,7 +17,7 @@ fc.append("".join(f"[s{i}]" for i in range(len(segs))) + f"concat=n={len(segs)}:
 ins = []; cur = "[v0]"
 for j, c in enumerate([c for c in caps.split(";") if c]):
     text, t0, t1 = c.split("@"); t1 = dur + 1 if t1 == "end" else float(t1); lines = text.split("|")
-    font = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 50)
+    font = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", int(os.environ.get("FS", "50")))   # FS=60: bigger captions
     while font.size > 34 and max(line_w(l, font) for l in lines) > 1000:
         font = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", font.size - 2)
     p = TMP + f"c{j}_{os.path.basename(out)}.png"; render(lines, p, font=font, stroke=3)
