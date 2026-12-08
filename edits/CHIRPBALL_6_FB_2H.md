@@ -70,4 +70,4 @@ Comment "DOG" and I'll send you the link 👇
 #chihuahua #dogtoys #christmasgift #dogmom
 
 ---
-I'll do this myself after each one goes live: reply to every DOG comment with the chirping ball's product link (once its page is live on hohohound.shop).
+I'll do this myself after each one goes live: reply to every DOG comment with **Here you go 👉 https://hohohound.shop/products/chirping-chase-ball 🐦**
