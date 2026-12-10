@@ -17,3 +17,13 @@ edits/hohohound/english/
 edits/squirrel/
 edits/rearreact/
 edits/chirpball/
+# Reel Editing System: keep media local, commit only rules + editor code
+edits/Reels/refs/*.mp4
+edits/Reels/songs/*.wav
+edits/Reels/songs/*.mp3
+edits/Reels/clips/
+edits/Reels/captions/
+edits/Reels/out/
+edits/Reels/finished/*.mp4
+edits/Reels/archive/
+edits/Reels/fonts/
