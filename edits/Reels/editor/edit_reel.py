@@ -23,6 +23,8 @@ def beat_at(beats, x):  # fractional beat index -> time
 ZOOMS = {"in": (1.0, 1.15), "out": (1.15, 1.0), "push": (1.0, 1.30), "static": (1.0, 1.0), "hook": (1.0, 1.0)}  # hook static: no zooms (10 Dec 2026)
 
 def render_seg(src, t_in, nframes, speed, zoom, focus, W, H, out, crf):
+    key = json.dumps([os.path.realpath(src), round(t_in, 4), nframes, round(speed, 5), zoom, focus, W, H, crf, 2])
+    if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key: return  # cached
     z0, z1 = ZOOMS[zoom]; fx, fy = focus; n1 = max(nframes - 1, 1)
     z = f"{z0}+({z1}-{z0})*on/{n1}"
     x = f"max(0,min(iw-iw/zoom,{fx}*iw-iw/zoom/2))"; y = f"max(0,min(ih-ih/zoom,{fy}*ih-ih/zoom/2))"
@@ -32,6 +34,7 @@ def render_seg(src, t_in, nframes, speed, zoom, focus, W, H, out, crf):
           f"eq=saturation=1.08,colorbalance=rm=0.02:bm=-0.02")
     sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{t_in:.4f}", "-i", src, "-an", "-vf", vf, "-frames:v", str(nframes),
         "-c:v", "libx264", "-crf", str(crf), "-preset", "medium", "-pix_fmt", "yuv420p", out])
+    open(out + ".key", "w").write(key)
 
 def build(code, final=False):
     sp = SPECS[code]; song = SONGS[sp["song"]]; beats = beat_grid(song)
