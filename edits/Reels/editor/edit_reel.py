@@ -49,7 +49,7 @@ def build(code, final=False):
     parts = []
     # hook
     if not 4.0 <= hook_end <= 5.0: print(f"WARN {code}: hook {hook_end:.2f}s outside 4–5 s")
-    p = f"{work}/s0.mp4"; render_seg(sp["src"], 0, hook_end_f, 1.0, "hook", sp["hook_focus"], W, H, p, crf); parts.append(p)
+    p = f"{work}/s0.mp4"; render_seg(sp["src"], sp.get("hook_in", 0), hook_end_f, sp.get("hook_speed", 1.0), "hook", sp.get("hook_focus", (0.5, 0.5)), W, H, p, crf); parts.append(p)
     ok = True
     for k, s in enumerate(sp["segs"]):
         src, t_in, nb, zoom, focus, shot_end = s; src = src or sp["src"]
@@ -64,7 +64,7 @@ def build(code, final=False):
     open(f"{work}/list.txt", "w").write("".join(f"file '{os.path.abspath(x)}'\n" for x in parts))
     sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{work}/list.txt", "-c", "copy", f"{work}/joined.mp4"])
     # captions: hook text(s) then CTA; every change on a cut frame
-    caps = sp["texts"] + [CTA]; starts = [0, cuts[sp["cta"] + 1]]
+    caps = sp["texts"] + [sp.get("cta_caption", CTA)]; starts = [0, cuts[sp["cta"] + 1]]
     pngs = []
     for i, c in enumerate(caps):
         png = f"captions/{code}_{i}.png"; caption.render(c["lines"], png); pngs.append(png)
@@ -74,7 +74,7 @@ def build(code, final=False):
         report.setdefault("caption_widths", []).append(round(wfrac, 3))
     ends = [starts[1] - 1, total_f - 1]
     # audio: countdown voice (hook sound) + song. Fixed gains (measured), no loudnorm filter: it shifts timing.
-    vfile, words = sp["voice"]; T = total_f / FPS; AF = "aformat=sample_rates=48000:channel_layouts=stereo"
+    vfile, words = sp["voice"] if sp.get("voice") else (os.path.join(ROOT, "songs", "vo_pixie.wav"), []); T = total_f / FPS; AF = "aformat=sample_rates=48000:channel_layouts=stereo"
     import soundfile as sf
     vo, vsr = sf.read(vfile, always_2d=True); SR = 48000
     if vsr != SR:
