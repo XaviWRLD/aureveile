@@ -10,6 +10,9 @@ def sh(cmd): subprocess.run(cmd, check=True)
 def probe_frames(p):
     return int(subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries",
                                "stream=nb_read_frames", "-of", "csv=p=0", p], capture_output=True, text=True).stdout.strip())
+def lufs(p):
+    o = subprocess.run(["ffmpeg", "-nostdin", "-i", p, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float([l for l in o.splitlines() if l.strip().startswith("I:")][-1].split()[1])
 def beat_grid(song):
     j = os.path.splitext(song["path"])[0] + ".beats.json"
     if not os.path.exists(j): sh(["python3", os.path.join(HERE, "song_scan.py"), song["path"]])
@@ -68,23 +71,33 @@ def build(code, final=False):
         if wfrac > 0.92: ok = False; print(f"FAIL caption {i} width {wfrac:.2f}")
         report.setdefault("caption_widths", []).append(round(wfrac, 3))
     ends = [starts[1] - 1, total_f - 1]
-    # audio: countdown voice (hook sound) + song
-    vfile, words = sp["voice"]; T = total_f / FPS
-    fc = []; ins = ["-i", f"{work}/joined.mp4"] + sum([["-i", p] for p in pngs], []) + ["-i", vfile, "-ss", f"{song_start:.4f}", "-i", song["path"]]
-    vi, si = 1 + len(pngs), 2 + len(pngs)
+    # audio: countdown voice (hook sound) + song. Fixed gains (measured), no loudnorm filter: it shifts timing.
+    vfile, words = sp["voice"]; T = total_f / FPS; AF = "aformat=sample_rates=48000:channel_layouts=stereo"
+    import soundfile as sf
+    vo, vsr = sf.read(vfile, always_2d=True); SR = 48000
+    if vsr != SR:
+        import librosa; vo = librosa.resample(vo.T, orig_sr=vsr, target_sr=SR).T
+    if vo.shape[1] == 1: vo = np.repeat(vo, 2, axis=1)
+    buf = np.zeros((int(round(T * SR)), 2))
+    for a, b, at in words:  # place each countdown word exactly
+        seg = vo[int(a * SR):int(b * SR)]; i0 = int(at * SR); buf[i0:i0 + len(seg)] += seg[:len(buf) - i0]
+    he = int(hook_end * SR); fl = int(0.04 * SR)
+    buf[he - fl:he] *= np.linspace(1, 0, fl)[:, None]; buf[he:] = 0
+    sf.write(f"{work}/voice.wav", buf, SR)
+    sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{song_start:.4f}", "-i", song["path"], "-af", f"atrim=0:{T:.4f},asetpts=PTS-STARTPTS,{AF}", f"{work}/song.wav"])
+    gv = -16 - lufs(f"{work}/voice.wav"); gs = -16 - lufs(f"{work}/song.wav")
+    fa = [f"[0:a]volume={gv:.2f}dB,asplit[ha0][key]", "[ha0]volume=0.6[ha]", f"[1:a]volume={gs:.2f}dB[m0]",
+          "[m0][key]sidechaincompress=threshold=0.02:ratio=8:attack=10:release=900[ma]",
+          f"[ha][ma]amix=inputs=2:normalize=0:duration=longest,atrim=0:{T:.4f}[a]"]
+    sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{work}/voice.wav", "-i", f"{work}/song.wav", "-filter_complex", ";".join(fa), "-map", "[a]", f"{work}/mix.wav"])
+    gm = -14 - lufs(f"{work}/mix.wav")
+    sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{work}/mix.wav", "-af",
+        f"volume={gm:.2f}dB,alimiter=limit=0.84:level=false:latency=1,afade=t=out:st={T-0.25:.4f}:d=0.25,atrim=0:{T:.4f}", f"{work}/audio.wav"])
+    fc = []; ins = ["-i", f"{work}/joined.mp4"] + sum([["-i", p] for p in pngs], []) + ["-i", f"{work}/audio.wav"]
     v = "[0:v]"
     for i, p in enumerate(pngs):
         fc.append(f"[{1+i}:v]scale={W}:{H}[c{i}]"); fc.append(f"{v}[c{i}]overlay=0:0:enable='between(n,{starts[i]},{ends[i]})'[v{i}]"); v = f"[v{i}]"
-    wl = []
-    for j, (a, b, at) in enumerate(words):
-        fc.append(f"[{vi}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,adelay={int(at*1000)}:all=1[w{j}]"); wl.append(f"[w{j}]")
-    fc.append(f"{''.join(wl)}amix=inputs={len(wl)}:normalize=0,apad,atrim=0:{hook_end:.4f},loudnorm=I=-16:TP=-2,"
-              f"aformat=sample_rates=48000:channel_layouts=stereo,afade=t=out:st={hook_end-0.04:.4f}:d=0.04,apad,atrim=0:{T:.4f},asplit[ha0][key]")
-    fc.append("[ha0]volume=0.6[ha]")
-    fc.append(f"[{si}:a]atrim=0:{T:.4f},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,loudnorm=I=-16:TP=-2,aformat=sample_rates=48000:channel_layouts=stereo[m0]")
-    fc.append("[m0][key]sidechaincompress=threshold=0.04:ratio=5:attack=15:release=300[ma]")
-    fc.append(f"[ha][ma]amix=inputs=2:normalize=0:duration=longest,atrim=0:{T:.4f},afade=t=out:st={T-0.25:.4f}:d=0.25,"
-              f"loudnorm=I=-14:TP=-1.5,alimiter=limit=0.84:level=false,aformat=sample_rates=48000[a]")
+    fc.append(f"[{1+len(pngs)}:a]anull[a]")
     out = f"out/{tag}/{code}_{sp['name']}{'_EDIT' if final else '_720p'}.mp4"
     vargs = ["-c:v", "libx264", "-crf", str(crf), "-preset", "slow" if final else "medium", "-pix_fmt", "yuv420p", "-r", str(FPS)]
     sh(["ffmpeg", "-nostdin", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fc), "-map", v, "-map", "[a]",
