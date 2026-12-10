@@ -20,7 +20,7 @@ def beat_grid(song):
 def beat_at(beats, x):  # fractional beat index -> time
     i = int(np.floor(x)); f = x - i
     return beats[i] + f * (beats[i + 1] - beats[i])
-ZOOMS = {"in": (1.0, 1.15), "out": (1.15, 1.0), "push": (1.0, 1.30), "static": (1.0, 1.0), "hook": (1.10, 1.0)}
+ZOOMS = {"in": (1.0, 1.15), "out": (1.15, 1.0), "push": (1.0, 1.30), "static": (1.0, 1.0), "hook": (1.0, 1.0)}  # hook static: no zooms (10 Dec 2026)
 
 def render_seg(src, t_in, nframes, speed, zoom, focus, W, H, out, crf):
     z0, z1 = ZOOMS[zoom]; fx, fy = focus; n1 = max(nframes - 1, 1)
@@ -48,10 +48,12 @@ def build(code, final=False):
     total_f = cuts[-1]; report = {"code": code, "song_start": round(song_start, 3), "drop": round(drop, 3), "cuts": cuts, "segs": []}
     parts = []
     # hook
+    if not 4.0 <= hook_end <= 5.0: print(f"WARN {code}: hook {hook_end:.2f}s outside 4–5 s")
     p = f"{work}/s0.mp4"; render_seg(sp["src"], 0, hook_end_f, 1.0, "hook", sp["hook_focus"], W, H, p, crf); parts.append(p)
     ok = True
     for k, s in enumerate(sp["segs"]):
         src, t_in, nb, zoom, focus, shot_end = s; src = src or sp["src"]
+        if zoom != "static": print(f"WARN {code} seg{k+1}: zoom {zoom!r} but house rule is no zooms")
         n = cuts[k + 2] - cuts[k + 1]; need = n / FPS; avail = shot_end - t_in - 0.02
         speed = min(1.0, avail / need)
         if speed < 0.8: ok = False; print(f"FAIL {code} seg{k+1}: speed {speed:.2f}")
@@ -104,7 +106,7 @@ def build(code, final=False):
         "-frames:v", str(total_f), *vargs, "-c:a", "aac", "-b:a", "256k", "-map_metadata", "-1", "-movflags", "+faststart", out])
     report.update({"total_s": round(T, 3), "cta_start_pct": round(100 * starts[1] / total_f, 1), "caption_starts": starts, "out": out})
     if not 13 <= T <= 15.5: print(f"WARN {code}: total {T:.2f}s outside 13–15.5")
-    if not 52 <= report["cta_start_pct"] <= 62: print(f"WARN {code}: CTA at {report['cta_start_pct']}%")
+    if not 66 <= report["cta_start_pct"] <= 74: print(f"WARN {code}: CTA at {report['cta_start_pct']}%")
     json.dump(report, open(out.replace(".mp4", ".json"), "w"), indent=1)
     print(("OK " if ok else "CHECK ") + json.dumps({k: report[k] for k in ("code", "total_s", "cta_start_pct", "song_start", "caption_widths")}))
 

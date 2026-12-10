@@ -6,7 +6,7 @@ FONT = os.environ.get("CAPTION_FONT", os.path.join(HERE, "..", "fonts", "Montser
 CHROME = os.environ.get("CHROME", "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome")
 W, H = 1080, 1920
 SIZE = float(os.environ.get("CAPTION_PX", 73)); CENTER_Y = float(os.environ.get("CAPTION_Y", 379))
-OUTLINE = 5.0 * SIZE / 67.5; LINE_H = SIZE * 79.5 / 67.5
+OUTLINE = float(os.environ.get("CAPTION_OUTLINE_K", 2.2)) * SIZE / 67.5  # thin outline (agreed 10 Dec 2026); LINE_H = SIZE * 79.5 / 67.5
 PAGE = """<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face { font-family: "Cap"; src: url("file://%(font)s"); font-weight: 600; }
 html,body { margin:0; background: transparent; } canvas { display:block; }

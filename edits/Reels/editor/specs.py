@@ -6,7 +6,8 @@ SONGS = {
     "lastxmas": {"path": "songs/Last_Christmas.mp3", "drop": 66.55},
     "bemybaby": {"path": "songs/Be_My_Baby.mp3", "drop": 130.26},
 }
-CTA = {"lines": ['Comment "DOG"', "if you want one.. 🎄⬇️"]}
+CTA = {"lines": ['Comment "DOG" if', "you want one! 🔥"]}
+# House rules 10 Dec 2026: no zooms (use "static" everywhere), hook 4–5 s, CTA ~70 %.
 # countdown voice: (file, [(word_in, word_out, place_at), ...]) "Three", "two", "one"
 PIXIE = ("songs/vo_pixie.wav", [(0.42, 0.95, 0.30), (2.48, 3.02, 1.25), (4.92, 5.55, 2.20)])
 ARCHIE = ("songs/vo_archie.wav", [(0.40, 0.98, 0.30), (2.30, 2.92, 1.25), (4.82, 5.40, 2.20)])
