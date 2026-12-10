@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""edit_reel.py R1 [R2 ...] [--final]   (Reel Editing System, section 7)"""
+import json, os, subprocess, sys, numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); os.chdir(ROOT)
+sys.path.insert(0, HERE)
+from specs import SONGS, SPECS, CTA
+import caption
+FPS = 60
+def sh(cmd): subprocess.run(cmd, check=True)
+def probe_frames(p):
+    return int(subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries",
+                               "stream=nb_read_frames", "-of", "csv=p=0", p], capture_output=True, text=True).stdout.strip())
+def beat_grid(song):
+    j = os.path.splitext(song["path"])[0] + ".beats.json"
+    if not os.path.exists(j): sh(["python3", os.path.join(HERE, "song_scan.py"), song["path"]])
+    return np.array(json.load(open(j))["beats"])
+def beat_at(beats, x):  # fractional beat index -> time
+    i = int(np.floor(x)); f = x - i
+    return beats[i] + f * (beats[i + 1] - beats[i])
+ZOOMS = {"in": (1.0, 1.15), "out": (1.15, 1.0), "push": (1.0, 1.30), "static": (1.0, 1.0), "hook": (1.10, 1.0)}
+
+def render_seg(src, t_in, nframes, speed, zoom, focus, W, H, out, crf):
+    z0, z1 = ZOOMS[zoom]; fx, fy = focus; n1 = max(nframes - 1, 1)
+    z = f"{z0}+({z1}-{z0})*on/{n1}"
+    x = f"max(0,min(iw-iw/zoom,{fx}*iw-iw/zoom/2))"; y = f"max(0,min(ih-ih/zoom,{fy}*ih-ih/zoom/2))"
+    vf = (f"setpts=(PTS-STARTPTS)/{speed},fps={FPS},tpad=stop_mode=clone:stop=3,"
+          f"scale={2*W}:{2*H}:force_original_aspect_ratio=increase:flags=lanczos,crop={2*W}:{2*H},"
+          f"zoompan=z='{z}':x='{x}':y='{y}':d=1:s={W}x{H}:fps={FPS},setsar=1,"
+          f"eq=saturation=1.08,colorbalance=rm=0.02:bm=-0.02")
+    sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{t_in:.4f}", "-i", src, "-an", "-vf", vf, "-frames:v", str(nframes),
+        "-c:v", "libx264", "-crf", str(crf), "-preset", "medium", "-pix_fmt", "yuv420p", out])
+
+def build(code, final=False):
+    sp = SPECS[code]; song = SONGS[sp["song"]]; beats = beat_grid(song)
+    W, H, crf, tag = (1080, 1920, 16, "final") if final else (720, 1280, 18, "preview")
+    work = f"out/work_{code}"; os.makedirs(work, exist_ok=True)
+    di = int(np.argmin(np.abs(beats - song["drop"]))); drop = beats[di]
+    hook_end_f = round(sp["hook_end"] * FPS); hook_end = hook_end_f / FPS
+    song_start = drop - hook_end
+    if song_start < song.get("min_off", 0): sys.exit(f"{code}: song_start {song_start:.2f} < min_off")
+    cuts = [0, hook_end_f]; cum = 0
+    for s in sp["segs"]:
+        cum += s[2]; cuts.append(round((beat_at(beats, di + cum) - song_start) * FPS))
+    if beat_at(beats, di + cum) > beats[-1]: sys.exit("song too short")
+    total_f = cuts[-1]; report = {"code": code, "song_start": round(song_start, 3), "drop": round(drop, 3), "cuts": cuts, "segs": []}
+    parts = []
+    # hook
+    p = f"{work}/s0.mp4"; render_seg(sp["src"], 0, hook_end_f, 1.0, "hook", sp["hook_focus"], W, H, p, crf); parts.append(p)
+    ok = True
+    for k, s in enumerate(sp["segs"]):
+        src, t_in, nb, zoom, focus, shot_end = s; src = src or sp["src"]
+        n = cuts[k + 2] - cuts[k + 1]; need = n / FPS; avail = shot_end - t_in - 0.02
+        speed = min(1.0, avail / need)
+        if speed < 0.8: ok = False; print(f"FAIL {code} seg{k+1}: speed {speed:.2f}")
+        p = f"{work}/s{k+1}.mp4"; render_seg(src, t_in, n, speed, zoom, focus, W, H, p, crf); parts.append(p)
+        f = probe_frames(p)
+        if f != n: ok = False; print(f"FAIL {code} seg{k+1}: {f} frames != {n}")
+        report["segs"].append({"in": t_in, "out": round(t_in + need * speed, 3), "speed": round(speed, 3), "frames": n, "zoom": zoom})
+    open(f"{work}/list.txt", "w").write("".join(f"file '{os.path.abspath(x)}'\n" for x in parts))
+    sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{work}/list.txt", "-c", "copy", f"{work}/joined.mp4"])
+    # captions: hook text(s) then CTA; every change on a cut frame
+    caps = sp["texts"] + [CTA]; starts = [0, cuts[sp["cta"] + 1]]
+    pngs = []
+    for i, c in enumerate(caps):
+        png = f"captions/{code}_{i}.png"; caption.render(c["lines"], png); pngs.append(png)
+        from PIL import Image
+        bb = Image.open(png).getbbox(); wfrac = (bb[2] - bb[0]) / 1080
+        if wfrac > 0.92: ok = False; print(f"FAIL caption {i} width {wfrac:.2f}")
+        report.setdefault("caption_widths", []).append(round(wfrac, 3))
+    ends = [starts[1] - 1, total_f - 1]
+    # audio: countdown voice (hook sound) + song
+    vfile, words = sp["voice"]; T = total_f / FPS
+    fc = []; ins = ["-i", f"{work}/joined.mp4"] + sum([["-i", p] for p in pngs], []) + ["-i", vfile, "-ss", f"{song_start:.4f}", "-i", song["path"]]
+    vi, si = 1 + len(pngs), 2 + len(pngs)
+    v = "[0:v]"
+    for i, p in enumerate(pngs):
+        fc.append(f"[{1+i}:v]scale={W}:{H}[c{i}]"); fc.append(f"{v}[c{i}]overlay=0:0:enable='between(n,{starts[i]},{ends[i]})'[v{i}]"); v = f"[v{i}]"
+    wl = []
+    for j, (a, b, at) in enumerate(words):
+        fc.append(f"[{vi}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,adelay={int(at*1000)}:all=1[w{j}]"); wl.append(f"[w{j}]")
+    fc.append(f"{''.join(wl)}amix=inputs={len(wl)}:normalize=0,apad,atrim=0:{hook_end:.4f},loudnorm=I=-16:TP=-2,"
+              f"aformat=sample_rates=48000:channel_layouts=stereo,afade=t=out:st={hook_end-0.04:.4f}:d=0.04,apad,atrim=0:{T:.4f},asplit[ha0][key]")
+    fc.append("[ha0]volume=0.6[ha]")
+    fc.append(f"[{si}:a]atrim=0:{T:.4f},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,loudnorm=I=-16:TP=-2,aformat=sample_rates=48000:channel_layouts=stereo[m0]")
+    fc.append("[m0][key]sidechaincompress=threshold=0.04:ratio=5:attack=15:release=300[ma]")
+    fc.append(f"[ha][ma]amix=inputs=2:normalize=0:duration=longest,atrim=0:{T:.4f},afade=t=out:st={T-0.25:.4f}:d=0.25,"
+              f"loudnorm=I=-14:TP=-1.5,alimiter=limit=0.84:level=false,aformat=sample_rates=48000[a]")
+    out = f"out/{tag}/{code}_{sp['name']}{'_EDIT' if final else '_720p'}.mp4"
+    vargs = ["-c:v", "libx264", "-crf", str(crf), "-preset", "slow" if final else "medium", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+    sh(["ffmpeg", "-nostdin", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fc), "-map", v, "-map", "[a]",
+        "-frames:v", str(total_f), *vargs, "-c:a", "aac", "-b:a", "256k", "-map_metadata", "-1", "-movflags", "+faststart", out])
+    report.update({"total_s": round(T, 3), "cta_start_pct": round(100 * starts[1] / total_f, 1), "caption_starts": starts, "out": out})
+    if not 13 <= T <= 15.5: print(f"WARN {code}: total {T:.2f}s outside 13–15.5")
+    if not 52 <= report["cta_start_pct"] <= 62: print(f"WARN {code}: CTA at {report['cta_start_pct']}%")
+    json.dump(report, open(out.replace(".mp4", ".json"), "w"), indent=1)
+    print(("OK " if ok else "CHECK ") + json.dumps({k: report[k] for k in ("code", "total_s", "cta_start_pct", "song_start", "caption_widths")}))
+
+if __name__ == "__main__":
+    final = "--final" in sys.argv
+    for c in [a for a in sys.argv[1:] if not a.startswith("--")]: build(c, final)
