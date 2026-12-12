@@ -100,3 +100,14 @@ SPECS.update({
             "segs": [(None, 5.60, 3, S_, (.5, .5), 7.90), (None, 8.10, 3, S_, (.5, .5), 10.20),
                      (None, 10.30, 3, S_, (.5, .5), 12.10), (None, 12.20, 3, S_, (.5, .5), 14.03)], "cta": 2},
 })
+
+# ---------------- HoHoHound Squirrel Chase Ball (12 Dec 2026) ----------------
+SPECS.update({
+    "S1": {"name": "Squirrel_Husky_EveryHuskyOwner", "src": "clips/sq_husky.mp4", "hook_end": 4.55, "song": "alliwant",
+           "voice": cd(PIXIE, 1.2, 2.15, 3.1),
+           "texts": [{"lines": ["Every Husky owner", "NEEDS this.. 🐺🐿️"]}],
+           "segs": [(None, 4.75, 3, S_, (.5, .5), 8.0),
+                    ("clips/sq_aussie.mp4", 4.0, 1.25, S_, (.5, .5), 5.6),   # user: swap 7-8 s for the hallway clip
+                    (None, 8.02, 2.5, S_, (.5, .5), 10.58), (None, 10.62, 3, S_, (.5, .5), 13.05),
+                    (None, 13.10, 2, S_, (.5, .5), 14.76)], "cta": 3},
+})
