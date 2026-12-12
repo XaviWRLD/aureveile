@@ -68,6 +68,7 @@ def build(code, final=False):
     sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{work}/list.txt", "-c", "copy", f"{work}/joined.mp4"])
     # captions: hook text(s) then CTA; every change on a cut frame
     caps = sp["texts"] + [sp.get("cta_caption", CTA)]; starts = [0, cuts[sp["cta"] + 1]]
+    caption.CENTER_Y = sp.get("cap_y", 379)  # per-reel caption height (centre of the text block, px of 1920)
     pngs = []
     for i, c in enumerate(caps):
         png = f"captions/{code}_{i}.png"; caption.render(c["lines"], png); pngs.append(png)
@@ -91,9 +92,18 @@ def build(code, final=False):
     sf.write(f"{work}/voice.wav", buf, SR)
     sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{song_start:.4f}", "-i", song["path"], "-af", f"atrim=0:{T:.4f},asetpts=PTS-STARTPTS,{AF}", f"{work}/song.wav"])
     gv = -16 - lufs(f"{work}/voice.wav"); gs = -16 - lufs(f"{work}/song.wav")
-    fa = [f"[0:a]volume={gv:.2f}dB,asplit[ha0][key]", "[ha0]volume=0.6[ha]", f"[1:a]volume={gs:.2f}dB[m0]",
-          "[m0][key]sidechaincompress=threshold=0.02:ratio=8:attack=10:release=900[ma]",
-          f"[ha][ma]amix=inputs=2:normalize=0:duration=longest,atrim=0:{T:.4f}[a]"]
+    if sp.get("hook_duck") is not None:  # plain dip: song at hook_duck x during the countdown, full from the drop
+        # level the song under the countdown to hook_duck x the song's level after the drop (the intro is much quieter)
+        y, _ = sf.read(f"{work}/song.wav", always_2d=True); rms = lambda a, b: np.sqrt(np.mean(y[int(a * SR):int(b * SR)] ** 2)) + 1e-9
+        k = round(min(sp["hook_duck"] * rms(hook_end, T) / rms(0, max(0.5, hook_end - 0.9)), 6.0), 3); r = 0.08
+        print(f"  hook song gain x{k} (= {sp['hook_duck']} of post-drop level)")
+        fa = [f"[0:a]volume={gv:.2f}dB[ha]",
+              f"[1:a]volume={gs:.2f}dB,volume='{k}+(1-{k})*clip((t-{hook_end - r:.4f})/{r},0,1)':eval=frame[ma]",
+              f"[ha][ma]amix=inputs=2:normalize=0:duration=longest,atrim=0:{T:.4f}[a]"]
+    else:
+        fa = [f"[0:a]volume={gv:.2f}dB,asplit[ha0][key]", "[ha0]volume=0.6[ha]", f"[1:a]volume={gs:.2f}dB[m0]",
+              "[m0][key]sidechaincompress=threshold=0.02:ratio=8:attack=10:release=900[ma]",
+              f"[ha][ma]amix=inputs=2:normalize=0:duration=longest,atrim=0:{T:.4f}[a]"]
     sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{work}/voice.wav", "-i", f"{work}/song.wav", "-filter_complex", ";".join(fa), "-map", "[a]", f"{work}/mix.wav"])
     gm = -14 - lufs(f"{work}/mix.wav")
     sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{work}/mix.wav", "-af",

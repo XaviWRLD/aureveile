@@ -105,9 +105,10 @@ SPECS.update({
 SPECS.update({
     "S1": {"name": "Squirrel_Husky_EveryHuskyOwner", "src": "clips/sq_husky.mp4", "hook_end": 4.55, "song": "alliwant",
            "voice": cd(PIXIE, 1.2, 2.15, 3.1),
-           "texts": [{"lines": ["Every Husky owner", "NEEDS this.. 🐺🐿️"]}],
+           "texts": [{"lines": ["Every Husky Mom", "NEEDS this.. 🐺🐿️"]}],
+           "cap_y": 250, "hook_duck": 0.7,   # user 12 Dec: text higher; song only -30 % under "3-2-1"
            "segs": [(None, 4.75, 3, S_, (.5, .5), 8.0),
                     ("clips/sq_aussie.mp4", 4.0, 1.25, S_, (.5, .5), 5.6),   # user: swap 7-8 s for the hallway clip
                     (None, 8.02, 2.5, S_, (.5, .5), 10.58), (None, 10.62, 3, S_, (.5, .5), 13.05),
-                    (None, 13.10, 2, S_, (.5, .5), 14.76)], "cta": 3},
+                    ("clips/sq_frenchie_shake.mp4", 3.70, 2.5, S_, (.5, .5), 5.95)], "cta": 3},  # last clip: grab + shake
 })
