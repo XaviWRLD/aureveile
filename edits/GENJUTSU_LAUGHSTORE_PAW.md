@@ -1,0 +1,60 @@
+# Laugh-store hook + paw projector body (Genjutsu Object Swap, 1080p, 15 Dec 2026)
+
+Refs: box 44011e25-81e5-4902-bf0e-3b159909ea26, projector bfdbed25-21fd-4768-812a-08ad57e3c547, logo 92b97dd0-4dea-42e3-92ec-96eae5b4f0d8.
+Jobs: hook 39d1834e (48 cr), body 944bac3e (96 cr). Body kept 'LeapLume' text on tote bag + projector base in 0–2.04 s → cut; fix = re-pass 0–4 s with logo-only prompt.
+
+## Hook prompt
+```
+MODE: Object Swap
+
+REFERENCES:
+- Img 1 = HoHoHound "Critter Hunt Projector" retail box (white cube box, emerald green stripe at top, cherry red band at bottom, HoHoHound French bulldog logo, window showing the cream paw projector, "CRITTER HUNT PROJECTOR" text, cartoon orange squirrel in the corner)
+- Img 2 = the cream paw-shaped projector itself (black toe pads, black base with HoHoHound logo)
+
+CHANGE ONLY:
+1. 0.0–3.7 s: Replace the whole retail display on the right side of the frame (the stacked clear plastic boxes with red-and-white Santa dog costumes inside, red cardboard trays) with a tall neat retail display of stacked HoHoHound Critter Hunt Projector boxes exactly like Img 1: many identical white cube boxes stacked in rows on red cardboard display trays, fronts facing the aisle, green top stripe, red bottom band, HoHoHound logo, the paw projector photo window and "CRITTER HUNT PROJECTOR" clearly visible on every box. Match Img 1's colours, logo and print exactly. Same position, same size, same perspective and the same camera-pass motion as the original display, boxes sliding past the camera as it pans along the shelf.
+2. Remove all on-screen caption text and emojis ("Babe the Dog doesn't need that..." and "Me:" with emojis) so the frame is clean.
+
+KEEP IDENTICAL TO THE SOURCE VIDEO:
+- The older man in the grey plaid flannel shirt and jeans, laughing hard, bent over, pointing at the display, his face, expression and every movement.
+- The blonde woman behind him covering her mouth, laughing.
+- The two tan dogs sniffing the floor and the small white fluffy dog looking up, same breeds and movements.
+- The warehouse store aisle: tall orange shelving with pallets, polished concrete floor, ceiling lights, the Christmas wreath, all unbranded.
+- Camera path, handheld shake, framing, timing, lighting, colour grade.
+- 3.7–4.0 s: the outdoor shot of the white dog on the grass stays exactly as in the source.
+
+INTERACTIONS:
+- The man's pointing finger aims at the HoHoHound boxes; boxes reflect the store lights slightly and cast soft shadows on the trays.
+
+AVOID: changing the people, dogs or store; warped or misspelled "HoHoHound" or "CRITTER HUNT PROJECTOR" text; boxes changing size or design between frames; leftover red Santa costumes; any other store brand or logo.
+```
+
+## Body prompt
+```
+MODE: Object Swap
+
+REFERENCES:
+- Img 1 = HoHoHound "Critter Hunt Projector" retail box (white cube box, emerald green stripe at top, cherry red band at bottom, HoHoHound French bulldog logo, window showing the cream paw projector, "CRITTER HUNT PROJECTOR" text, cartoon orange squirrel in the corner)
+- Img 2 = the cream paw-shaped projector (cream body, four glossy black toe pads, big black main pad with the round lens, black round base with power button and small HoHoHound logo)
+- Img 3 = HoHoHound logo (cartoon French bulldog in a Santa hat)
+
+CHANGE ONLY:
+1. 0.0–1.6 s: Replace the open white "LeapLume" box on the table with the open HoHoHound box from Img 1 (same box, flaps open, white tissue paper and black cable inside). Match the print exactly: green top stripe, red bottom band, HoHoHound logo, paw projector window, "CRITTER HUNT PROJECTOR".
+2. 0.0–1.6 s: Replace the paw projector the hand lifts out of the box with the exact projector from Img 2: cream body, black toe pads and main pad, lens glowing in the main pad, black base with the small HoHoHound logo. Same size, same grip, same lifting motion.
+3. 0.0–1.6 s: On the red tote bag in the background, replace the yellow LeapLume dog logo and lettering with the HoHoHound logo from Img 3 and the word "HoHoHound".
+4. 1.6–7.1 s: Every time the projector appears (on the floor by the wall plug with an orange glow, and small on the floor in the background behind the dog), it is the exact projector from Img 2 with the HoHoHound logo on the base.
+5. Remove the on-screen caption "Do NOT let a Dog Mom see this..." and its emojis for the whole clip so the frame is clean.
+
+KEEP IDENTICAL TO THE SOURCE VIDEO:
+- The golden retriever at the table and his sniffing; the hand and arm.
+- The German Shepherd, the two kids sitting on the floor (boy in green shirt, girl in pink shirt) clapping, the dad standing in the background: faces, clothes, every movement.
+- The floor projection: glowing golden holes with little grass tufts and the cartoon orange squirrel leaping from hole to hole, the small glowing paw-print marks, same positions and timing.
+- The room: grey walls, white door, wall shelf with toys, glowing paw-print sign, marble-look floor, wall plug and black cable.
+- Cuts, camera path, framing, timing, lighting, colour grade.
+
+INTERACTIONS:
+- Lens glow comes from the black main pad of the Img 2 projector; the orange light pool on the floor stays where it is.
+- The hand holds the projector by the paw body exactly like the source; fingers stay natural.
+
+AVOID: any "LeapLume" text or logo left anywhere; warped or misspelled "HoHoHound"; changing the dogs, kids, dad or projection animals; projector shape or colour drifting between frames; adding extra squirrels or new animals.
+```
