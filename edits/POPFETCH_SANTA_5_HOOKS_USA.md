@@ -67,3 +67,14 @@ The full 12.6 s driving clip would cost ~88 credits per hook. Trimming it to 6.1
 1. Were 498ae2a2 (tuxedo cat + Golden) or f4f242f5 (white British Shorthair) ever posted?
 2. Allow `d2ol7oe51mr4n9.cloudfront.net` so 9f319664 can be trimmed to 6.1 s.
 3. Product reference: Shopify image popup-ball-pink.jpg (and the other colours). Use a different colour per Reel (pink, blue, red, green, pink).
+
+## Build log – 15 Dec 2026 (all 5 generated)
+- Scene refs (nano_banana_3 4K, 2 cr each): 525f9d24 Golden, 71026863 Maine Coon, 94ac2f94 kitchen, 19f12e2c grandma, b92e04aa dad Santa + black Lab.
+- Genjutsu Motion Transfer 720p (42 cr each), driving video c89be4ba (first 6.1 s of the competitor clip): 8bd6a5b0 (1), e8eb8440 (2), 13426929 (3), e3d05613 (4), 9c38eb9c (5). Each prompt used 2 shots (Santa's DIY ball → paper burst; POV gift-box reveal) and an AVOID block (fire, text, glow). No fire and no baked-in text in any of the 5.
+- Hook 3: the Frenchie came out as a fluffy chow-like dog (it inherits the cat's fluffy shape from the driving clip). Paper bursts in 1/3/4/5 rise in a tall streamer column; hook 2 scatters flat (best).
+- B-roll ball colour fix: the payoff b-roll (498ae2a2 / f4f242f5) has a lime ball. `recolor.py` does a selective HSV hue swap (hue 65–150 °, sat > 0.35) → pink 330 / blue 225 / red 0. The couch, tree and room stay untouched.
+- Payoff sections (each used ≤ 2×): 498 living-room pop (R1, R4), f4f carpet pop (R2, R5), 498 hallway squash (R3, R5), f4f close-up (R4). Pop frame = 10.7 s in both clips; hallway squash = 7.5 s.
+- Music: new elevenlabs sleigh-bell build (22b8860f, 0–6.87 s) hard-cut into the 808 groove of 90d7703d at its drop. Drop placed on the squash/pop. SFX: Epidemic paper rip at 1.55 s + cartoon boing on the pop (downloaded once per video).
+- Text: hook y=1020 (0–2.9 s), "Vs… the real one 👀" y=1240 (3.05–5.96 s), CTA "50% OFF today 🎄 / Comment “POP” 💬" (top over the dark couch, bottom on the hallway).
+- Music versions are loudnormed to about -13.3 LUFS. NoMusic versions have SFX only at a fixed level (about -24 LUFS), to sit under an in-app sound.
+- Credits: 10 (images) + 210 (hooks) + 1.75 (music) ≈ 222 cr.
