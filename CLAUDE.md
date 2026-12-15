@@ -29,6 +29,12 @@
 - 9 Dec 2026 (FB): the 6 Dec 23:52 FB post of "The tree in our living room moved" = 16.1K views after 3 days, flat at ~2K for 2 days then a second-wave spike on day 3 (98.8% from Reels, 27x more non-follower views, 3-s views 8.3K = 52%, 643 reactions, 30 shares, 28 comments, 31 link clicks, 74 follows). FB can re-push a Reel 2–3 days later, so don't judge FB Reels before day 3 and don't delete/repost slow starters.
 - Winning format: 3-2-1 blanket tease (Genjutsu motion transfer of the viral clip's hand timing onto our own new scene) + spoken "Three… two… one!" + reveal on the music drop + family reaction. "Wait for grandma's reaction" (grey blanket, golden puppy) hit 1.2K IG views in 2 h.
 
+## Paw Projector (HoHoHound, confirmed from supplier footage 15 Dec 2026)
+- Real unit: white paw-shaped dome with green LED, black base; our branded version has the HoHoHound logo on the base. Landed cost $26 to US ($16.90 + $9.10 freight), 6–10 days. Sell $49.95.
+- Real modes only: (1) gold holes with grass/flowers + orange squirrel, (2) same gold holes + lilac mouse, (3) cyan rings + white mice (faint grid lines between rings are real). Animals are cartoon-style; videos may render them sharper/photoreal but must keep the same animals, colours and hole style. NO purple bunnies / red foxes unless the supplier confirms more modes.
+- The squirrel mode HAS SOUNDS (the projector plays its own squirrel/game sounds) – use real-style squirrel sounds in Reels and mention sound as a feature.
+- Funnel note: send the "PAW" DM/bio link straight to /products/paw-projector, not the homepage (248/260 sessions landed on / in Dec 1–14).
+
 ## Content
 - Facebook Reels perform best (474k-view winner). Facebook captions: story-style, specific ICP, "Tag them 👇 Link in comments", max 4 Facebook-relevant hashtags (no TikTok tags like #TikTokMadeMeBuyIt).
 - Top ICPs: Raynaud's / always-cold people (keep "comfort product, not a treatment"), gift buyers, dads, dog walkers.
