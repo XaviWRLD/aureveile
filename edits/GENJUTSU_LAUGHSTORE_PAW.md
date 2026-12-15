@@ -58,3 +58,8 @@ INTERACTIONS:
 
 AVOID: any "LeapLume" text or logo left anywhere; warped or misspelled "HoHoHound"; changing the dogs, kids, dad or projection animals; projector shape or colour drifting between frames; adding extra squirrels or new animals.
 ```
+
+## 14 s version (15 Dec 2026)
+- Hook 0–3.375 (Genjutsu) → body 2.08–7.04 of 944bac3e (LeapLume part cut) → +6 s Seedance 2.5 video_extension forward of the body at 1080p (job bc13bb1c, 96 cr), trimmed to 14.0 s.
+- Sound: Epidemic SFX on the silent Genjutsu part (store ambience, man belly-laugh, kids laughing, cute squeaks, playful dog bark) + Seedance native audio on the extension. loudnorm -14 → measured -15.3 LUFS.
+- Text: hook "“The dog doesn’t need that…” 😳" (baked "Me: 🤣🐶" kept), 3.4–6.3 s "The dog 2 days later: 🐿️🤣", CTA 11.5–14 s "50% OFF today 🎄 / Comment “PAW” 🐾" on the dark lower-left.
