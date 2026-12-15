@@ -71,3 +71,9 @@ AVOID: any "LeapLume" text or logo left anywhere; warped or misspelled "HoHoHoun
 - B-roll: 480p Seedance draft 69867c9c (Lab + squirrel rings), used 2.6–7.3 s and the 12.67–14.04 s cuddle shot slowed 1.65x. Beagle/puppy shots cut so the Lab is the only dog.
 - Edit: hook 0–2.5 + 3.6–6.04 (dead pause cut) = 4.94 s; captions "He has no idea / what's under there 👀" (0–2.75), "That night… 🐿️🤣" (4.94–7.2), CTA "50% OFF today 🎄 / Comment "PAW" 💬" (9.9–12). −15 LUFS.
 - Build: edits/hohohound/backyard321/build.sh + caps.py (local, gitignored).
+
+### v2 – German Shepherd + bump fix (15 Dec 2026) – 11 s
+- User fix: v1 blanket lay flat, then the projector "magically" appeared. Fix = reference image with the blanket TENTED over a visible dome bump (nano_banana_3 4K, text + product ref only; passing the old scene image made it copy the flat blanket). Ref 0cae92a1-09f2-41c0-b230-8e3a154be4d5 (German Shepherd, flag on porch).
+- Hook: hf_mult_motion_control 720p (42 cr) job 0bb70531-efbd-44a9-9fe8-965ac8dca0fa, refs 0cae92a1 + bfdbed25 (cream paw projector), driving 6192794a. Prompt had an "OBJECT PERMANENCE" block – it worked: the bump stays and the projector is revealed in the same spot.
+- B-roll: latest squirrel clip bc13bb1c (German Shepherd, kids, gold holes, 1080p 6 s, native audio).
+- Edit: hook 0–2.45 + 3.45–6.04 (pause cut) = 5.04 s, then b-roll 0–6 s. VO at 0.15/1.0/2.35. Hook text y=830 (over the dog's chest, clear of the flag), CTA y=1640 from 9.0 s. −13.9 LUFS. Build: backyard321/build2.sh.
