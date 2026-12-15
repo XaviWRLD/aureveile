@@ -87,3 +87,21 @@ AVOID: any "LeapLume" text or logo left anywhere; warped or misspelled "HoHoHoun
 - `PawProjector_Backyard321_GSD_ViralSound.mp4` (11.07 s, -14.1 LUFS): same picture as GSD_Beat, with the music swapped for the viral sound from the user's reference video B (sfx/viralB.wav, the same sound as the Laugh Store ViralSound cut).
 - The sound's bass drop is at 2.325 s; delayed 0.625 s so it lands on the projector reveal at 2.95 s. Level 0.6 before the drop, 0.9 after.
 - The "Three… two… one!" VO and the dog bark are kept. The drum roll is dropped (it clashed with the sound's intro). GSD b-roll native audio at 0.45. Script: backyard321/build4.sh.
+
+## 15 Dec 2026 – POV 3-2-1 #2: American flag blanket (front yard) → dark living room Thanksgiving family
+- Stills (nano_banana_3 4K, 2 cr each):
+  - Hook scene 2472387e: the user's real yard photo (brick colonial, porch flag, red Adirondack chairs), a flag blanket tented over the projector, a happy Golden.
+  - Living room: 1504bba4 → darker 788097cf → wide projection e13df143. That last one is unused so far; the b-roll was made from 788097cf.
+- Genjutsu 1080p:
+  - Hook e867234d (driving 6192794a), 72 cr.
+  - B-roll f51e1590 (driving: competitor A 3.25–8.59 s, caption blurred, media d6873251), 60 cr.
+  - Total 140 cr incl. stills.
+- Flaws:
+  - A second white dome sits next to the projector after the reveal (~1 s on screen).
+  - The b-roll dog looks a bit shepherd-like in its first second.
+  - The b-roll projector is small, at the back of the frame.
+- Edit (edits/hohohound/flag321/build.sh):
+  - Hook cut 0.4–2.2 + 2.9–5.75, reveal at 3.75 s.
+  - "All I Want for Christmas Is You": drop (50.03 s in the user's file) at 3.78 s, song start 46.25 s.
+  - Riser, punch-in, count bumps, zoom-out, reveal flash, zoomin xfade, b-roll at 0.85× speed. 10.28 s.
+- Outputs: PawProjector_Flag321_Thanksgiving_AllIWant.mp4 (-15.7 LUFS) + _NoMusic.mp4.

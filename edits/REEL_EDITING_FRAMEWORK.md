@@ -82,6 +82,29 @@ Also in the library, not yet added to `build.py`: Last Christmas (plus the Puddi
 
 ---
 
+## 4b. Motion edits: visual hook, riser, zoom-out, transitions (added 15 Dec 2026)
+
+Every 3-2-1 now gets these. Reference build: `edits/hohohound/flag321/build.sh`.
+
+| Effect | When | How (ffmpeg) |
+|---|---|---|
+| **Visual hook (punch-in)** | Frame 1 to 0.3 s | The zoom starts at 1.18× and eases to the base level, so the first frame already moves. Hook text is fully visible on frame 1 (no fade-in). |
+| **Count bumps** | On "Three", "Two" and "One" | A 0.12 s +3–4 % zoom bump on each spoken word, so the cuts feel punchy without real cuts. |
+| **Subtle zoom-out** | 0 s → reveal | The base zoom goes 1.06× → 1.00× across the whole 3-2-1 (slow, barely visible, builds tension). The b-roll also gets 1.05× → 1.00× over its length. |
+| **Reveal flash + punch** | The reveal frame | A white flash at 55 % for 2 frames, then 25 % for 2 frames, plus a 1.08× → 1.0 punch over 0.3 s. |
+| **Riser** | 0 s → the drop | A synthesized riser (rising sine sweep plus growing filtered noise, made with `aevalsrc`, so there is no licence issue). It peaks just before the drop and stops hard on it. Keep the riser peak about 40 % quieter than the drop (gain ~0.28), or the drop feels weaker. |
+| **Transition hook → b-roll** | Right after the reveal | `xfade=transition=zoomin:duration=0.3`: it zooms through the product into the payoff scene. |
+
+Zoom technique: `scale=w='2*trunc(1080*(Z)/2)':h=-2:eval=frame,crop=1080:1920`. Z is an expression of `t` (base zoom-out plus `max(0,1-|t-T|/0.12)` bumps).
+
+**Music levels with a riser:** song 0.22 before the drop, 0.8 after, then `loudnorm -14`. Check the RMS envelope: the drop must clearly be louder than the end of the riser.
+
+**Hook text proven by competitors:** "Do NOT let a dog mommy see this 😍" (a Leap-store competitor got big views with "Do NOT let a Dog Mom see this").
+
+**CTA (clear version):** 2 separate lines that pop in 0.3 s apart. "50% OFF today only 🎄" (84 px), then "Comment “PAW” for the link 💬" (72 px). Hold both for the last ~4.5 s, on the dark floor (y 1520 / 1640).
+
+---
+
 ## 5. Post caption (100–150 characters including hashtags)
 
 ```
