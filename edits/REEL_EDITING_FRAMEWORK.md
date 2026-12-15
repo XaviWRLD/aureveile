@@ -86,6 +86,12 @@ Also in the library, not yet added to `build.py`: Last Christmas (plus the Puddi
 
 Every 3-2-1 now gets these. Reference build: `edits/hohohound/flag321/build.sh`.
 
+**User feedback, v3 (15 Dec 2026). This overrides the table below where they conflict:**
+- Use ONE constant, very subtle zoom-out across the whole hook (1.05× → 1.00×). No punch-ins and no zoom bumps on the counts. Keep the reveal flash and the transition.
+- Let the hook breathe: use the full tease (about 4.8 s to the reveal). Don't cut the pauses.
+- The CTA comes in at **70 % of the video** and holds to the end.
+- Target 13–14 s with no extra generations. Stretch the b-roll with slow motion, using `setpts=PTS/0.68` plus `minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1` (smooth, but slow to render: about 4 min per export).
+
 | Effect | When | How (ffmpeg) |
 |---|---|---|
 | **Visual hook (punch-in)** | Frame 1 to 0.3 s | The zoom starts at 1.18× and eases to the base level, so the first frame already moves. Hook text is fully visible on frame 1 (no fade-in). |
