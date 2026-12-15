@@ -90,5 +90,5 @@ Script: everything below is reproducible from the commands in this session.
 | Score | Synthesised in Python with no third-party music: a watch tick on the tempo map above, a Shepard tone, and a D drone that resolves to D major. The duck map creates the silence at 86 s, and the last frame is dry. |
 | Mix | The original KEEPER mix is untouched except for the 86–88 s duck and the last frame. The score sits 10–20 dB under it. |
 
-Files: `edits/keeper/KEEPER_NolanCut_scope.mp4` (main), `edits/keeper/KEEPER_NolanCut_full169.mp4`
+Files: `edits/keeper/KEEPER_NolanCut_scope.mp4` (main), `edits/keeper/KEEPER_NolanCut_full.mp4`
 (the same finish without bars), and `edits/keeper/stems/` (tick, Shepard and drone WAVs for Fairlight).
