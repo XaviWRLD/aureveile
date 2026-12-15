@@ -77,3 +77,8 @@ AVOID: any "LeapLume" text or logo left anywhere; warped or misspelled "HoHoHoun
 - Hook: hf_mult_motion_control 720p (42 cr) job 0bb70531-efbd-44a9-9fe8-965ac8dca0fa, refs 0cae92a1 + bfdbed25 (cream paw projector), driving 6192794a. Prompt had an "OBJECT PERMANENCE" block – it worked: the bump stays and the projector is revealed in the same spot.
 - B-roll: latest squirrel clip bc13bb1c (German Shepherd, kids, gold holes, 1080p 6 s, native audio).
 - Edit: hook 0–2.45 + 3.45–6.04 (pause cut) = 5.04 s, then b-roll 0–6 s. VO at 0.15/1.0/2.35. Hook text y=830 (over the dog's chest, clear of the flag), CTA y=1640 from 9.0 s. −13.9 LUFS. Build: backyard321/build2.sh.
+
+### v3 – beat drop + stronger text (15 Dec 2026)
+- Sound: elevenlabs_music_v2_5 14 s instrumental festive trap (job 90d7703d, ~2 cr); its 808 drop is at 4.8 s → started at 1.85 s so the drop lands at 2.95 s = the frame the projector is fully revealed. Under it: Epidemic "Cartoon, Musical, Mysterious Build Up, Drum Roll, Comical" (hit at 2.8 s, delayed 0.12 s), VO, dog whine, then the squirrel clip's own kids/game audio at 0.75. Music 0.35 before the drop, 0.5 after. −14.8 LUFS.
+- Text: InterDisplay-Black, plain white, no stroke/shadow; pop-in (scale 0.9→1 + 0.12 s fade) and 0.2 s fade-out. Hook "He has NO idea / what's under there 👀" from frame 0 to 2.7 s (y=830). CTA "50% OFF today only 🎄 / Comment "PAW" 💬" 8.04 s → end (3 s, y=1630). No caption over the squirrel clip's first 3 s: the floor and wall are too bright for plain white text.
+- Build: backyard321/build3.sh.
