@@ -63,3 +63,11 @@ AVOID: any "LeapLume" text or logo left anywhere; warped or misspelled "HoHoHoun
 - Hook 0–3.375 (Genjutsu) → body 2.08–7.04 of 944bac3e (LeapLume part cut) → +6 s Seedance 2.5 video_extension forward of the body at 1080p (job bc13bb1c, 96 cr), trimmed to 14.0 s.
 - Sound: Epidemic SFX on the silent Genjutsu part (store ambience, man belly-laugh, kids laughing, cute squeaks, playful dog bark) + Seedance native audio on the extension. loudnorm -14 → measured -15.3 LUFS.
 - Text: hook "“The dog doesn’t need that…” 😳" (baked "Me: 🤣🐶" kept), 3.4–6.3 s "The dog 2 days later: 🐿️🤣", CTA 11.5–14 s "50% OFF today 🎄 / Comment “PAW” 🐾" on the dark lower-left.
+
+## Backyard 3-2-1 + flag (15 Dec 2026) – 12 s
+- Ref image (nano_banana_3 4K, 2 cr): 9fba8509-380e-4f9a-8dcb-ab7b10eac569 – POV dog mom, plaid sleeve, cream knit blanket, yellow Lab w/ red collar, US suburban backyard, white picket fence + wreath, US flag on porch across the road.
+- Hook: hf_mult_motion_control 720p (42 cr) job ef8b207f-85db-4be5-9a92-5e90a1a2b596; driving video 6192794a (viral blanket 3-2-1); product ref 04322b01 (white paw projector, HoHoHound base).
+- VO: seed_audio, voice Daisy (0.2 cr) job c10cbe1f – "Three… two… ONE!" placed at 0.2 / 1.2 / 2.25 s.
+- B-roll: 480p Seedance draft 69867c9c (Lab + squirrel rings), used 2.6–7.3 s and the 12.67–14.04 s cuddle shot slowed 1.65x. Beagle/puppy shots cut so the Lab is the only dog.
+- Edit: hook 0–2.5 + 3.6–6.04 (dead pause cut) = 4.94 s; captions "He has no idea / what's under there 👀" (0–2.75), "That night… 🐿️🤣" (4.94–7.2), CTA "50% OFF today 🎄 / Comment "PAW" 💬" (9.9–12). −15 LUFS.
+- Build: edits/hohohound/backyard321/build.sh + caps.py (local, gitignored).
