@@ -82,3 +82,8 @@ AVOID: any "LeapLume" text or logo left anywhere; warped or misspelled "HoHoHoun
 - Sound: elevenlabs_music_v2_5 14 s instrumental festive trap (job 90d7703d, ~2 cr); its 808 drop is at 4.8 s → started at 1.85 s so the drop lands at 2.95 s = the frame the projector is fully revealed. Under it: Epidemic "Cartoon, Musical, Mysterious Build Up, Drum Roll, Comical" (hit at 2.8 s, delayed 0.12 s), VO, dog whine, then the squirrel clip's own kids/game audio at 0.75. Music 0.35 before the drop, 0.5 after. −14.8 LUFS.
 - Text: InterDisplay-Black, plain white, no stroke/shadow; pop-in (scale 0.9→1 + 0.12 s fade) and 0.2 s fade-out. Hook "He has NO idea / what's under there 👀" from frame 0 to 2.7 s (y=830). CTA "50% OFF today only 🎄 / Comment "PAW" 💬" 8.04 s → end (3 s, y=1630). No caption over the squirrel clip's first 3 s: the floor and wall are too bright for plain white text.
 - Build: backyard321/build3.sh.
+
+## Backyard 3-2-1 – ViralSound version (15 Dec 2026)
+- `PawProjector_Backyard321_GSD_ViralSound.mp4` (11.07 s, -14.1 LUFS): same picture as GSD_Beat, with the music swapped for the viral sound from the user's reference video B (sfx/viralB.wav, the same sound as the Laugh Store ViralSound cut).
+- The sound's bass drop is at 2.325 s; delayed 0.625 s so it lands on the projector reveal at 2.95 s. Level 0.6 before the drop, 0.9 after.
+- The "Three… two… one!" VO and the dog bark are kept. The drum roll is dropped (it clashed with the sound's intro). GSD b-roll native audio at 0.45. Script: backyard321/build4.sh.
