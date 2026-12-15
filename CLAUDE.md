@@ -33,6 +33,7 @@
 - Real unit: white paw-shaped dome with green LED, black base; our branded version has the HoHoHound logo on the base. Landed cost $26 to US ($16.90 + $9.10 freight), 6–10 days. Sell $49.95.
 - Real modes only: (1) gold holes with grass/flowers + orange squirrel, (2) same gold holes + lilac mouse, (3) cyan rings + white mice (faint grid lines between rings are real). Animals are cartoon-style; videos may render them sharper/photoreal but must keep the same animals, colours and hole style. NO purple bunnies / red foxes unless the supplier confirms more modes.
 - The squirrel mode HAS SOUNDS (the projector plays its own squirrel/game sounds) – use real-style squirrel sounds in Reels and mention sound as a feature.
+- 15 Dec 2026 – NEW cheaper supplier, 3 styles now on the listing (Shopify product 16436445053260, handle paw-projector, title "Critter Hunt Projector – Interactive Pet Toy 🐾", option "Style", all $49.95 / compare $99.95): (1) Paw – Squirrel Hunt (gold holes + cartoon squirrel), (2) Kitty – Mouse Hunt (white kitty-head unit, cyan rings + mice), (3) Black Cat – Red Mouse Hunt (black cat-head unit, red "void" holes + red mice). Red mice are real on the black cat unit only. New supplier unit cost still unknown – ask before repricing. Variant images are supplier renders; swap in real footage when available.
 - Funnel note: send the "PAW" DM/bio link straight to /products/paw-projector, not the homepage (248/260 sessions landed on / in Dec 1–14).
 
 ## Content
