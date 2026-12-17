@@ -184,6 +184,8 @@ A 480p draft followed by a 720p finish costs more than going straight to 720p.
 5. **Timed beats**: "0–1.3 s: …, 1.3–2.6 s: …". Quote every spoken line exactly ("THREE!", "Ho! Ho! HOUND!").
 6. **Sound list**: voice character, game SFX, pet sounds. End with "No music, no on-screen text."
 
+**Check the driving/source video's sharpness first** (17 Dec 2026). Genjutsu Object Swap / Motion Transfer keep the source's detail and blur. The McDonald's Happy Meal hook stayed soft even after a 1080p upscale because the competitor source was only 712×1276 and already compressed. Use a source that is at least 1080p and sharp (download the original post in top quality, or film your own clip on an iPhone) before paying for 720p/1080p.
+
 **The model copies the reference image's layout.** If the projection image has 11 small rings, the video will have 11+ small rings with blob critters. Fix the reference image first (5 big rings, one critter mid-leap), then animate. That fix took the squirrels from blobs to real squirrels in one generation.
 
 ---
