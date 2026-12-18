@@ -1,0 +1,11 @@
+# Travel-mom voice swap (18 Dec 2026)
+- Source: the user's own 1080p Genjutsu result (12.04 s). Its audio is the competitor's original track.
+- 0–3.40 s: the dad's voice is muted completely. From 3.40 s the original song plays (0.06 s fade-in).
+- New seed_audio takes: "Ready? … Three… two… One."
+  - Words placed at 0.18 / 1.00 / 1.60 / 2.72 s, matching his speech bursts.
+  - Voices: Sienna, Nora, Luna, Elena.
+- Loudness: about −14 LUFS. Video stream copied unchanged.
+- Still open:
+  - The user picks a voice and checks lip sync.
+  - The burned-in competitor captions are still in the video.
+  - Full Reel edit: Thunderstruck drop at 162.18 s on the reveal.
