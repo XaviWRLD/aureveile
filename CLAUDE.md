@@ -1,5 +1,13 @@
 # myHeatedGloves – working preferences
 
+## START HERE (added 19 Dec 2026)
+- Read `ORGANIC_ECOM_PLAYBOOK.md` first: results log, winning formats, hooks/CTAs, Higgsfield costs and lessons, editing framework summary, sound library with drop times, footage inventory (used vs fresh clips), project log.
+- Full editing spec: `edits/REEL_EDITING_FRAMEWORK.md`. Latest builds: `edits/hohohound/originals20/build.py`, `edits/hohohound/santa321_catmoms/build.py`.
+- Story hooks beat ICP-claim hooks ~5x ("My Husky finally met someone louder than him" 8.6K vs "Every Husky Mom NEEDS this" 1.7K). Cat moms over-perform on IG.
+- CTA keywords (PAW/HUNT/CAT/MOUSE/BALL/POP/GIFT) each need a DM automation to the right product page; today only PAW exists and it points to the projector.
+- Single-pass loudnorm can land too hot: always re-measure with ebur128 and correct (edits/tools/fixloud.sh).
+- Songs (mp3) are not in git; keep them locally in edits/Reels/songs/.
+
 ## Image / video generation (user feedback, Nov 2026)
 - AI-looking, unrealistic images are NOT acceptable. Realism is the top priority.
 - Preferred image model: **Nano Banana 2.1 at 4K** – it gave the user a realistic result where GPT Image 2.6 (1k, "low" quality default) looked fake.
