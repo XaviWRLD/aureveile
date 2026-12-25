@@ -1,0 +1,20 @@
+# TossJet FX520: first 8 Reel concepts (26 Dec 2026)
+
+Rules for all: silver FX520 at true size (26.5 x 20.5 cm, 10.4 x 8.1 in). Pilots are adults or teens 14+.
+Outdoors, open space, never flown at people. 12-15 s. Hook + CTA only, styled per `edits/REEL_ON_SCREEN_TEXT.md`.
+Never say "F-35". No "unbreakable". CTA: Comment JET / if you want one.
+Things marked (S) must be true on our sample first.
+
+| # | Hook | What happens | Ending |
+|---|---|---|---|
+| 1 | I bought my husband a toy jet. / I've lost him 😂 | Wife films from the kitchen window: he's in the yard in slippers, flying it. Cuts: noon, sunset, dusk, same slippers | He sees her, grins, holds up one finger: "One more!" |
+| 2 | He said it was / for our son 🙄 | Teen son stands with his hand out for the remote. Dad keeps flying and turns his back | Son sits on the grass, defeated. Dad: "Almost your turn." |
+| 3 | My dad is 71. / Watch his face 🥹 | Grandpa holds the remote, unsure. The jet lifts off and his face lights up | He laughs like a kid: "Can I keep it?" |
+| 4 | He told me he was / mowing the lawn 😑 | Mower sits still, grass half cut. Pan up: the jet flies over, he's hiding behind the shed | He's caught, slowly reaches for the mower |
+| 5 | Our neighbor came to / complain. Then this 😂 | Neighbor walks over with arms crossed. Cut: neighbor has the remote, both men cheering | Next day the neighbor has a jet too |
+| 6 | My teen hasn't looked / at his phone in an hour 😳 | Phone buzzes on the porch step. Teen and friend run across a field after the jet | Mom picks up the ringing phone, smiles, puts it down |
+| 7 | Wait until the sun / goes down 👀 | Jet in hand at golden hour, launch, sky darkens, its lights glow against the dusk (S: lights) | Lights loop overhead, whole family looking up |
+| 8 | First flight: my dad / vs my brother 😂 | Dad launches and it noses into the grass. Brother picks it up, throws it, it flies (S: hand launch, survives a grass landing) | Dad: "Mine had wind." |
+
+Film or generate first: 1, 4, 5, 7. Different hooks and settings, so the results tell us which angle works.
+Decision after 7 days: over ~20K views or orders = make more around that hook. All under 2K = change the angle.
