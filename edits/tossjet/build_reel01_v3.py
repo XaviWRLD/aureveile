@@ -37,8 +37,10 @@ for i,(c,a,b) in enumerate(caps): v+=f"[x{i}][{i+1}:v]overlay=enable='gte(t,{a})
 v+=f'[x{len(caps)}]trim=0:{T},format=yuv420p[v];'
 ci=[y for c,*_ in caps for y in('-i',f'{W}/{c}.png')]; m=len(caps)+1
 vol=f"if(lt(t,{REV-.02}),0.55,if(between(t,6.2,7.35),0.16,if(between(t,13.2,14.7),0.2,0.6)))"
+ONLY=os.environ.get('ONLY')  # 1 = music, 0 = NoMusic
 for music,out in((1,'reel01_v3_BeMyBaby.mp4'),(0,'reel01_v3_NoMusic.mp4')):
+    if ONLY and int(ONLY)!=music: continue
     if music: a=f"[0:a]volume='if(between(t,6.2,7.35)+between(t,13.2,14.9),1.15,1.8)':eval=frame[am];[{m}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume='{vol}':eval=frame[mu];[am][mu]amix=inputs=2:normalize=0:duration=first,"
-    else: a='[0:a]volume='if(between(t,6.2,7.35)+between(t,13.2,14.9),1.15,1.8)':eval=frame,'
+    else: a="[0:a]volume='if(between(t,6.2,7.35)+between(t,13.2,14.9),1.15,1.8)':eval=frame,"
     a+=f'afade=t=out:st={T-.6}:d=0.6,loudnorm=I=-14:TP=-1.5:LRA=11,atrim=0:{T},aresample=48000[a]'
     run('-i',f'{W}/base.mov',*ci,*(['-ss',str(SS),'-t','16','-i',SONG] if music else []),'-filter_complex',v+a,'-map','[v]','-map','[a]','-t',str(T),'-c:v','libx264','-crf','17','-preset','fast','-r','30','-c:a','aac','-b:a','192k','-movflags','+faststart',out)
