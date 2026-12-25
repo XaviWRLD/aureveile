@@ -50,6 +50,8 @@
 - Product: blue foam RC jet, soft-looking black nose, 2 rear propellers. Brand files: `brand/tossjet/v3_toy/` (current toy style; ignore the root and v2 versions). Storyboards: `edits/tossjet/`.
 - TRUE TO SIZE (user rule, 25 Dec 2026): the jet must be shown at real size in every photo and video. Dimensions from the Gravity Gliders listing (confirm with our supplier): jet 32 x 25.5 x 9 cm (12.6 x 10 x 3.5 in), box 35.5 x 29 x 7 cm. Cues: held in one adult hand, about a 6-year-old's forearm + hand long, about twice the remote's width. Keep it at the same distance from the camera as the people, never closer. Reject oversized results.
 - No SU-27 text or red star on the jet; no "indestructible" claim. Still to confirm with the supplier: soft nose, age rating, take-off distance, US toy safety papers.
+- Supplier listing seen 26 Dec 2026 (AliExpress, model FX620, $17.95 incl. shipping per user): jet 34 x 25 cm, box 37 x 26 x 8 cm, remote 11.5 x 10 cm (use these sizes over the Gravity Gliders ones). EPP foam, listing says silicone nose. Two controls only (throttle + steering) = glider, not shown to hover or fly indoors. In the box: 1 battery (~35 min USB charge), 2 propellers, foam glue, wire landing gear, LED light strip. Box art appears to say 10 min flight. Colors: blue, red, yellow.
+- Real jet is printed "SU-35", "FX620", "CHINA AIR FORCE" and red stars: our videos show a different, clean design. Need a plain version from the supplier, or videos must match the real one. No age rating or US safety papers shown on the listing.
 - Target: US boy moms. CTA keyword: JET.
 
 ## Content
