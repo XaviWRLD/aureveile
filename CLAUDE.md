@@ -2,6 +2,7 @@
 
 ## START HERE (added 19 Dec 2026)
 - Read `ORGANIC_ECOM_PLAYBOOK.md` first: results log, winning formats, hooks/CTAs, Higgsfield costs and lessons, editing framework summary, sound library with drop times, footage inventory (used vs fresh clips), project log.
+- On-screen text: `edits/REEL_ON_SCREEN_TEXT.md` (user's guide, 25 Dec 2026) wins over the framework for text placement, sizing and style: Montserrat Bold 68 px, white, 8 px black outline, centered at x=510, inside x 120–900 / y 320–1440, CTA from 80%. Example build: `edits/tossjet/build_reel01_v5.py`.
 - Full editing spec: `edits/REEL_EDITING_FRAMEWORK.md`. Latest builds: `edits/hohohound/originals20/build.py`, `edits/hohohound/santa321_catmoms/build.py`.
 - Story hooks beat ICP-claim hooks ~5x ("My Husky finally met someone louder than him" 8.6K vs "Every Husky Mom NEEDS this" 1.7K). Cat moms over-perform on IG.
 - CTA keywords (PAW/HUNT/CAT/MOUSE/BALL/POP/GIFT) each need a DM automation to the right product page; today only PAW exists and it points to the projector.
