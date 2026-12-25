@@ -31,9 +31,19 @@ def icon():
     # one tapered swoosh curving up into a large jet; stays inside a circular crop
     sw=f'<path d="M366 588 C318 646 226 664 138 588 C196 768 362 776 430 640Z" fill="{NAVY}" stroke="{NAVY}" stroke-width="12" stroke-linejoin="round"/>'
     return f'<g transform="translate(-25 -30) scale(1.15)">'+sw+jet(565,425,2.7,42,CREAM,NAVY,ORG)+'</g>'
+def profile():
+    # clean version: jet only, optically centred for the circular crop
+    return jet(484,528,3.25,42,CREAM,NAVY,ORG)
+def banner():
+    # 1640x624 Facebook cover. Phones crop to the middle ~1100 px and the profile photo covers the bottom, so content sits centre/upper
+    a,x=text('TOSS',0,0,190,4); b,x2=text('JET',x+2,0,190,8)
+    w=x2+142; ox=(1640-w)/2
+    return (f'<g transform="translate({ox} 300)"><path d="{a}" fill="{CREAM}"/><path d="{b}" fill="{ORG}"/>{jet(x2+80,-62,.6,42,CREAM,NAVY,NAVY)}</g>')
 out={'tossjet_logo':svg(2060,800,wordmark(NAVY,ORG,'#FFFFFF')),
  'tossjet_logo_on_cream':svg(2060,800,wordmark(NAVY,ORG,CREAM),CREAM),
  'tossjet_logo_on_navy':svg(2060,800,wordmark(CREAM,ORG,NAVY),NAVY),
- 'tossjet_icon':svg(1000,1000,icon(),ORG)}
+ 'tossjet_icon':svg(1000,1000,icon(),ORG),
+ 'tossjet_profile_clean':svg(1000,1000,profile(),ORG),
+ 'tossjet_fb_banner_clean':svg(1640,624,banner(),NAVY)}
 for n,s in out.items():
-    open(n+'.svg','w').write(s); cairosvg.svg2png(bytestring=s.encode(),write_to=n+'.png',output_width=2000 if 'icon' in n else 3600)
+    open(n+'.svg','w').write(s); cairosvg.svg2png(bytestring=s.encode(),write_to=n+'.png',output_width=2000 if 'icon' in n or 'profile' in n else 3280 if 'banner' in n else 3600)
