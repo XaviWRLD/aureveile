@@ -48,3 +48,8 @@ These replace the 0-2s frame on each sheet. Rules: movement in the first frame, 
 
 Hook image fixes to write into the video prompts: 0 jet too close to dad, push it back toward the fence; 2 drone looks bigger than planned; 3 small print on the mug; 4 jet too big and its nose is not black.
 Higgsfield image IDs (0-6): d9b1d961-487f-462e-866a-cb771ea869c8, b984ddca-97f9-46b7-8741-1ce3f909aa60, dead2c49-05e2-4d7d-ad28-2bfc43f9d93d, 3ebe9118-0382-4352-b554-d44440c3ea97, 8cbac163-a9a0-4e09-beaf-9bbfb83f32e8, 29357fda-9927-4078-b806-bf226064b51a, d727ae31-a334-48f7-b315-9fdd189c324b
+
+### HappyWan 480p drafts (26 Dec 2026, 14 s, 14 credits each; video files not in git, on Higgsfield)
+- 5 cookie jar `adc836bf-1b32-4315-b2ee-b398e6652b9e`: best draft. Fix: boy looks about 13, jet grows too big near 9 s, print on one friend's shirt, lettering on the phone call screen.
+- 1 paper planes `1ddb7aad-14a2-4ecd-b9c2-e2844c98e337`: great opening and sunset. Fix: boy looks about 12 from the porch shot on (the sheet reference pulls him younger), jet too big in his hands and in the low pass, jet passes in front of him.
+- 3 kitchen blinds `12bcabdc-ca3c-4682-98f7-855435d421b9`: best story. Fix: propeller on the nose at midday and sunset (real one has 2 at the rear), bare legs in the "my turn" shot, mug print.
