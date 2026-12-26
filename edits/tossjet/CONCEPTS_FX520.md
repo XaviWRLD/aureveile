@@ -33,3 +33,15 @@ Sheets with hook, timing and wow moment: `edits/tossjet/sheets_fx520/`. Clean ve
 
 Fix before video: 0 extra hands (frames 1-2); 1 jet too big (frames 4-5); 2 shoe logo (3) and drone too close to a real brand (2, 6); 4 two jets (2), shoe logos; 6 two jets (1), jet too close to the water (4).
 Flight moments must match what our sample can really do.
+
+### New visual hooks for batch 2 (user asked for stronger openings, 26 Dec 2026)
+These replace the 0-2s frame on each sheet. Rules: movement in the first frame, readable with sound off, jet true to size, never aimed at people. Status: written, no images or video made yet.
+| # | First 2 seconds | Leads into |
+|---|---|---|
+| 0 | Dad's laptop-webcam view: he talks seriously to work, silver jet streaks across the yard behind him, his eyes go wide | Quick rewind to the gift being opened |
+| 1 | Teen tips a laundry basket of 100 paper planes off the deck; all of them drop like rocks onto the lawn | He stares at the pile, mom hides the gift |
+| 2 | Big generic drone hovers mid-frame; silver jet rips across the sky behind it, both teens' heads whip round | Rewind to the unimpressed gift moment |
+| 3 | Kitchen blinds snap open at 6 am: husband in a flapping robe sprints across the frosty lawn after a jet | Son asks for a turn |
+| 4 | Dad throws with full confidence; jet goes straight down, nose in the turf; daughter slowly turns to camera | "My turn" |
+| 5 | Camera inside the cookie jar looking up: phone drops in, cookies jump, lid slams, teen's shocked face through the glass | Mom slides the jet over |
+| 6 | Mom in pink robe and slippers runs across frame, mug in one hand, launches the jet with the other, no coffee spilled | Son's jaw drops, then the pond pass |
