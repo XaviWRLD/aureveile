@@ -54,6 +54,9 @@
 - Real jet is printed "SU-35", "FX620", "CHINA AIR FORCE" and red stars: our videos show a different, clean design. Need a plain version from the supplier, or videos must match the real one. No age rating or US safety papers shown on the listing.
 - Variants seen 26 Dec 2026 (same listing, limited-offer prices): FX520 silver, F-35-like, 26.5 x 20.5 cm, $18.75, box says 14+; RX620 Camouflage 34 x 25 x 9 cm, $21.39, no text visible on the jet, red star on the box; J20 FX630 grey, $22.72, box says 14+; also SU57 FX657 and FX523 (not checked). CHOSEN: FX520 silver (user, 26 Dec 2026). Use its size and look in all new visuals; older blue-jet videos, images and orange box no longer match. Concepts: `edits/tossjet/CONCEPTS_FX520.md`. Angle: dads and teens 14+.
 - AGE: boxes seen say 14+. Don't show young children flying the jet unless the supplier proves a lower rating; show teens, dads, adults.
+- PRICES (user-set, 26 Dec 2026): 1 jet $44.95, 2 jets $69.95, free US shipping. These replace $39.95 / $64.95.
+- STORE: tossjet.shop (64sw6d-9r.myshopify.com, Horizon theme). Site built 26 Dec 2026 and saved in the live theme, not published until the user says yes. Product handle tossjet-foam-rc-jet, variants "1 jet" / "2 jets". US market has fixed USD prices and free shipping. Shipping at checkout comes from Markets, not delivery profiles. Design rules: DESIGN.md in the theme root. Images: `brand/tossjet/store/` (jet cut out of the supplier photo, not AI).
+- Not on the site until confirmed: battery, flight time, lights, box contents, delivery time, return terms.
 - Target: US boy moms. CTA keyword: JET.
 
 ## Content

@@ -3,7 +3,7 @@
 
 **Title:** TossJet – Foam RC Jet
 **Subtitle:** The toy jet he'll say is "for the kids."
-**Price:** 1 for $39.95 · 2 for $69.95 (save $9.95)
+**Price:** 1 for $44.95 · 2 for $69.95 (save $19.95)
 **Button:** Add to cart
 **Under button:** Ages 14+ · Ships to the US in [CHECK: X–X] days
 
@@ -45,4 +45,4 @@ Size 10.4 x 8.1 in (26.5 x 20.5 cm) · foam · 2.4 GHz remote · flight time [CH
 Ages 14+. Not for young children. Keep hands, hair and faces away from the propellers. Never fly at people, animals, roads or near airports. Don't leave the battery charging unattended.
 
 **Search title:** TossJet Foam RC Jet | Remote Control Plane for Ages 14+
-**Search description:** A lightweight foam RC jet for dads, teens and anyone who can't share a remote. $39.95, or 2 for $69.95.
+**Search description:** A lightweight foam RC jet for dads, teens and anyone who can't share a remote. $44.95, or 2 for $69.95.
