@@ -53,3 +53,9 @@ Higgsfield image IDs (0-6): d9b1d961-487f-462e-866a-cb771ea869c8, b984ddca-97f9-
 - 5 cookie jar `adc836bf-1b32-4315-b2ee-b398e6652b9e`: best draft. Fix: boy looks about 13, jet grows too big near 9 s, print on one friend's shirt, lettering on the phone call screen.
 - 1 paper planes `1ddb7aad-14a2-4ecd-b9c2-e2844c98e337`: great opening and sunset. Fix: boy looks about 12 from the porch shot on (the sheet reference pulls him younger), jet too big in his hands and in the low pass, jet passes in front of him.
 - 3 kitchen blinds `12bcabdc-ca3c-4682-98f7-855435d421b9`: best story. Fix: propeller on the nose at midday and sunset (real one has 2 at the rear), bare legs in the "my turn" shot, mug print.
+
+### 1080p plan (user, 26 Dec 2026)
+- Hook text calls out the buyer; CTA "Comment JET / for the link" from 80%. Built by `caption_fx520.py`.
+- Hooks: 5 "Boy moms, try the phone jar trick", 1 "Boy moms, paper planes are OVER", 3 "Wives, do NOT buy your husband this".
+- 4th Reel: remake the orange TossJet wrap hook (X-cut, foil peel, jet reveal) with the silver FX520 and teen hands, then new 1080p b-roll.
+- HappyWan 1080p price: 56 credits per 14 s, 48 per 12 s, 16 per 4 s. Waiting for the user's yes.
