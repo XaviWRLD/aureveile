@@ -18,3 +18,18 @@ Things marked (S) must be true on our sample first.
 
 Film or generate first: 1, 4, 5, 7. Different hooks and settings, so the results tell us which angle works.
 Decision after 7 days: over ~20K views or orders = make more around that hook. All under 2K = change the angle.
+
+## Batch 2 (26 Dec 2026): 7 videos with image sheets
+Sheets with hook, timing and wow moment: `edits/tossjet/sheets_fx520/`. Clean versions in `raw/`. 21 credits.
+| # | Hook | Buyer | Wow moment |
+|---|---|---|---|
+| 0 | Do NOT let a boy mom see this | Boy moms, gift buyers | Jet streaks past dad's video call |
+| 1 | My son made 100 paper planes. None of them flew | Boy moms | Jet skims a lawn of paper planes |
+| 2 | He begged for a $500 drone. I spent $45 | Parents of teens | Jet dives along the hill |
+| 3 | I bought our son a jet. My husband won't give it back | Wives | Jet across a sunset |
+| 4 | My dad said it's a boys' toy. Watch this | Dads, daughters | Up between the goalposts |
+| 5 | I took his phone and gave him this instead. Day 3 | Moms, screen time | Chase through tall grass |
+| 6 | He said moms can't fly | Moms of teen boys | Low pass over a pond |
+
+Fix before video: 0 extra hands (frames 1-2); 1 jet too big (frames 4-5); 2 shoe logo (3) and drone too close to a real brand (2, 6); 4 two jets (2), shoe logos; 6 two jets (1), jet too close to the water (4).
+Flight moments must match what our sample can really do.
