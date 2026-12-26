@@ -47,6 +47,7 @@
 - Funnel note: send the "PAW" DM/bio link straight to /products/paw-projector, not the homepage (248/260 sessions landed on / in Dec 1–14).
 
 ## TossJet (new brand, Dec 2026)
+- START HERE: `edits/tossjet/TOSSJET_MASTER.md` (store, supplier needs, videos, prompts, profit; 26 Dec 2026). The one-page layout is live: homepage = buy page.
 - Product: blue foam RC jet, soft-looking black nose, 2 rear propellers. Brand files: `brand/tossjet/v3_toy/` (current toy style; ignore the root and v2 versions). Storyboards: `edits/tossjet/`.
 - TRUE TO SIZE (user rule, 25 Dec 2026): the jet must be shown at real size in every photo and video. Dimensions from the Gravity Gliders listing (confirm with our supplier): jet 32 x 25.5 x 9 cm (12.6 x 10 x 3.5 in), box 35.5 x 29 x 7 cm. Cues: held in one adult hand, about a 6-year-old's forearm + hand long, about twice the remote's width. Keep it at the same distance from the camera as the people, never closer. Reject oversized results.
 - No SU-27 text or red star on the jet; no "indestructible" claim. Still to confirm with the supplier: soft nose, age rating, take-off distance, US toy safety papers.
