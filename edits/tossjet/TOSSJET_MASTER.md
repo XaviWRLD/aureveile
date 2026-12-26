@@ -211,7 +211,7 @@ Homepage banner: `tossjet-hero.jpg` and `tossjet-hero-mobile.jpg`. Cut-out jet: 
 - **Tracking page:** /pages/track-order looks numbers up on 17TRACK. It's built to switch to Track123 once that app is installed; it isn't yet.
 
 ### Shipping and markets
-- 5 markets: United States, Australia, Euro countries (26), Malta, Rest of world (74 countries).
+- 5 markets: United States, Australia, Euro countries (26), Malta, Rest of world (71 countries).
 - Shipping at checkout comes from **Markets**, not delivery profiles. Any new market needs its own flat rate, or checkout shows no shipping option.
 - Orders don't go to the supplier by themselves. Place each by hand or connect an app such as DSers.
 
