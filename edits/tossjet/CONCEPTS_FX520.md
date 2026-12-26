@@ -35,7 +35,7 @@ Fix before video: 0 extra hands (frames 1-2); 1 jet too big (frames 4-5); 2 shoe
 Flight moments must match what our sample can really do.
 
 ### New visual hooks for batch 2 (user asked for stronger openings, 26 Dec 2026)
-These replace the 0-2s frame on each sheet. Rules: movement in the first frame, readable with sound off, jet true to size, never aimed at people. Status: written, no images or video made yet.
+These replace the 0-2s frame on each sheet. Rules: movement in the first frame, readable with sound off, jet true to size, never aimed at people. Images made 26 Dec 2026 (Nano Banana 2.1 4K, 21 credits): `edits/tossjet/hooks_fx520/`. No video yet.
 | # | First 2 seconds | Leads into |
 |---|---|---|
 | 0 | Dad's laptop-webcam view: he talks seriously to work, silver jet streaks across the yard behind him, his eyes go wide | Quick rewind to the gift being opened |
@@ -45,3 +45,6 @@ These replace the 0-2s frame on each sheet. Rules: movement in the first frame, 
 | 4 | Dad throws with full confidence; jet goes straight down, nose in the turf; daughter slowly turns to camera | "My turn" |
 | 5 | Camera inside the cookie jar looking up: phone drops in, cookies jump, lid slams, teen's shocked face through the glass | Mom slides the jet over |
 | 6 | Mom in pink robe and slippers runs across frame, mug in one hand, launches the jet with the other, no coffee spilled | Son's jaw drops, then the pond pass |
+
+Hook image fixes to write into the video prompts: 0 jet too close to dad, push it back toward the fence; 2 drone looks bigger than planned; 3 small print on the mug; 4 jet too big and its nose is not black.
+Higgsfield image IDs (0-6): d9b1d961-487f-462e-866a-cb771ea869c8, b984ddca-97f9-46b7-8741-1ce3f909aa60, dead2c49-05e2-4d7d-ad28-2bfc43f9d93d, 3ebe9118-0382-4352-b554-d44440c3ea97, 8cbac163-a9a0-4e09-beaf-9bbfb83f32e8, 29357fda-9927-4078-b806-bf226064b51a, d727ae31-a334-48f7-b315-9fdd189c324b
