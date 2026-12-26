@@ -56,7 +56,9 @@
 - AGE: boxes seen say 14+. Don't show young children flying the jet unless the supplier proves a lower rating; show teens, dads, adults.
 - PRICES (user-set, 26 Dec 2026): US $44.95 / $69.95. Eurozone €44.95 / €69.95. Australia = the US price converted, fixed at A$68.95 / A$106.95 (update by hand if the rate moves). Rest of world = the euro price auto-converted (e.g. £39, C$71). Free shipping in every market.
 - STORE: tossjet.shop (64sw6d-9r.myshopify.com, Horizon theme). LIVE since 26 Dec 2026, password off. Product handle tossjet-foam-rc-jet, variants "1 jet" / "2 jets". Shipping at checkout comes from Markets, not delivery profiles: every new market needs a flat rate with originLocationsToAdd set, or checkout shows no shipping option. Design rules: DESIGN.md in the theme root. Images: `brand/tossjet/store/` (jet cut out of the supplier photo, not AI).
-- Not on the site until confirmed: battery, flight time, lights, box contents, delivery time, return terms.
+- Delivery (user, 26 Dec 2026): 6-10 days. Never show the supplier box on the site (user rule). Carousel (7 images, 4:5) in `brand/tossjet/store/tossjet-1..7*.jpg`, text slides built from `store/src/`; photos are AI (Nano Banana 2.1 4K, 18 credits) from supplier references of the jet and the shared remote (left stick power, right stick steer, middle button on/off).
+- Tracking page /pages/track-order: goes to Track123 (/apps/track123) once that app is installed, uses 17TRACK until then.
+- Not on the site until confirmed: battery details, flight time, lights, box contents, return terms.
 - Target: US boy moms. CTA keyword: JET.
 
 ## Content
