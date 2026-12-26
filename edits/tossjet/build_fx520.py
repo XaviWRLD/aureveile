@@ -14,7 +14,7 @@ R={
  caps=[(0,1,[('Boy moms, 100 planes.',[]),('Not ONE flew',['1f62d'])],1340),(2,3,[('So I got him this',['1f381'])],1360),(4,4,[('Wait... it actually',[]),('FLIES',['1f631'])],420),(5,5,CTA,1340)]),
 '3_kitchen_blinds':dict(drop=3,shots=[('3',0,2.57,2.57),('3',2.6,4.57,2.0),('3',4.6,6.49,2.0),('3',6.52,9.32,2.8),('3',9.56,11.16,1.6),('3',11.28,14.03,2.74)],
  caps=[(0,0,[('Wives, do NOT buy',[]),('your husband this',['1f62d'])],420),(1,2,[('It was for our SON',['1f602'])],1360),(3,3,[('He’s been out',[]),('there ALL day',['1f62d'])],880),(4,4,[('He’s been out',[]),('there ALL day',['1f62d'])],1340),(5,5,CTA,1350)]),
-'4_tossjet_wrap':dict(drop=5,shots=[('h',0,1.12,1.12),('h',1.13,2.24,1.12),('h',2.26,4.03,2.0),('b',0.25,2.23,2.0),('b',2.6,3.4,0.8),('b',4.14,6.94,2.8),('b',7.55,9.15,1.6),('b',9.18,12.03,2.85)],
+'4_tossjet_wrap':dict(drop=5,shots=[('h',0,1.12,1.12),('h',1.12,1.46,0.4),('h',2.26,4.03,2.0),('b',0.25,2.23,2.0),('b',2.6,3.4,0.8),('b',4.14,6.94,2.8),('b',7.55,9.15,1.6),('b',9.18,11.87,2.69)],
  caps=[(0,2,[('Boy moms, this beats',[]),('another video game',['1f3ae'])],405),(3,4,[('Just throw it',[]),('and steer',['1f680'])],1340),(5,5,[('Look at it GO',['1f631'])],420),(6,6,[('Look at it GO',['1f631'])],880),(7,7,CTA,425)])}
 def line(t,es,s):
     F=ImageFont.truetype(FT,s); im=Image.new('RGBA',(1700,320),(0,0,0,0)); d=ImageDraw.Draw(im)
