@@ -35,4 +35,5 @@ Files in `edits/tossjet/broll10/` (videos not in git). True-size check: at the s
 Files `*_1080p_NoMusic.mp4` (not in git), sound raised only, no music or text yet.
 - 1 `14d127ac-19f3-4871-a720-4010398c537b` good. 3 `2a8c70ec-53d3-4acd-9ca7-8724714e902b` good (jet looks olive in shadow). 7 `a5644054-a0bb-4872-845b-a6094654a9d6` good, size problem fixed. 6 `64a974d1-a34b-43ef-99d0-199e3b5821c1` good, nose hidden or grey from behind.
 - 2 `4e2f7290-f168-4d1b-bf86-d3b1e59f1514` jet looks bigger than real (close to a wide lens). 4 `c07346ef-c93a-451e-bf94-fe4f400c63da` porch shot good; on the lawn the jet is about a third too big and its wings turn straight, like a propeller plane.
-- Not made in 1080p: 8, 9, 10.
+- 8 `6d5932ca-e4ce-496b-8f43-75b5762d3b46` and 9 `fe722c20-d7ee-46d2-a9bd-1c308447a82a` good (32 credits). In 9 the jet passes a bit closer at about 1.4 s.
+- Finished and on point: 1, 3, 6, 7, 8, 9. Not made in 1080p: 10.
