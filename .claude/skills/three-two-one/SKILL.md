@@ -106,6 +106,15 @@ Run `scripts/check321.sh clip.mp4 outdir`. It makes a contact sheet with a time 
 
 The loudness curve shows when there is sound, not which word it is. Ask the user to listen for the words and the accent.
 
+**Known problem: the hands move after the word.** In the first draft the lift came 0.3-0.6 s after each number, even though the prompt asked for both together. Fix it in the edit, for free:
+
+1. Find the frame where each word starts (loudness curve) and the frame where each lift starts (contact sheet).
+2. Cut the still video frames between them. Cut the same number of frames from the silent audio after the word, so picture and sound stay the same length.
+3. Keep the whoosh on the pull. Line that part up exactly.
+4. Look at every cut for a jump in the face, hands or blanket.
+
+Worked example: `edits/tossjet/321_pallet/build_draft1.py` (8.0 s became 6.1 s, with "One" at 3.1 s and the full reveal at 3.6 s).
+
 Tell the user what is wrong, then ask before paying for a retake. Small timing slips are often fixed for free in the edit by trimming the pauses between counts.
 
 ## Step 5: Final and edit
