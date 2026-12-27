@@ -115,6 +115,10 @@ The loudness curve shows when there is sound, not which word it is. Ask the user
 
 Worked example: `edits/tossjet/321_pallet/build_draft1.py` (8.0 s became 6.1 s, with "One" at 3.1 s and the full reveal at 3.6 s).
 
+**If the word comes after the lift** (1080p take, 27 Dec 2026): when the lift hides the face behind the blanket, move the audio word onto the lift. Cut the frames where the mouth says the number. The late "One!" goes onto the pull too, with room tone filling its old place. See `build_1080.py` in the same folder.
+
+**If the product peeks out during a tease:** `cover.py` in the same folder stretches the blanket down over the strip, frame by frame. The model ignores "no boxes visible", so expect this on big lifts.
+
 Tell the user what is wrong, then ask before paying for a retake. Small timing slips are often fixed for free in the edit by trimming the pauses between counts.
 
 ## Step 5: Final and edit
