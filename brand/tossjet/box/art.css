@@ -1,0 +1,4 @@
+@font-face{font-family:R;src:url(Rubik_800ExtraBold.ttf)}@font-face{font-family:N;src:url(Nunito_800ExtraBold.ttf)}
+*{box-sizing:border-box;margin:0}body{position:relative;overflow:hidden;font-family:N;color:#fff;background:#FF5A1F}
+svg{display:block}.i{width:200px;height:200px;border-radius:50%;background:#FFCB1F;border:10px solid #fff;padding:40px;flex:none}.i svg{width:100%;height:100%;fill:none;stroke:#1B1F4B;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.b{display:flex;gap:36px;align-items:center}.b b{font:82px/1 R;letter-spacing:-.01em;display:block;color:#fff}.b span{font-size:52px;line-height:1.1;display:block;margin-top:12px;color:#FFE9B8}
