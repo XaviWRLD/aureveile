@@ -18,3 +18,9 @@ Jet at true size (26.5 x 20.5 cm), black nose with no propeller, 2 rear propelle
 | 10 | The throw (S) | Empty baseball outfield | Teen winds up like a pitcher | Releases the jet, it climbs | Dad on the bench stands up | Best throw of the season | Dads, boy moms |
 
 Order: 10 stills (Nano Banana, 4K, 2 credits each) -> user picks -> HappyWan 480p (4 each) -> 1080p winners (16 each).
+
+## Results (27 Dec 2026)
+Files in `edits/tossjet/broll10/` (videos not in git). True-size check: at the same distance the jet (26.5 cm) is about as long as a head is tall.
+- Photos: 01, 04, 07, 08 replaced by `_v2`. Use the `_v2.jpg` as video references for 04 and 07 (retouched by `retouch_v2.py`).
+- Good 480p drafts: 2 doorbell `7619f306-4a1e-4f4e-bce3-41ef7513cd48`, 3 ball drop `6a8fa1e9-3439-4b31-80a9-2ecb8c0f1344`, 9 red barn `e7bb3d66-67a7-4ce7-93ff-53670c3b444e`, 10 throw `590cea6d-4030-43a9-b58d-829a60b356ff`.
+- Redo: 1, 5, 7 jet too small; 4 boy looks about 12 in the second shot; 6 jet pops up at ground level next to him; 8 odd mark in the lens at the end.
