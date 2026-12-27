@@ -1,7 +1,7 @@
 """1080p 3-2-1: words moved onto the lifts, boxes hidden on both teases, dead time cut. Frame numbers at 24 fps."""
 import subprocess,cv2,numpy as np
 from cover import cover
-R='TossJet_321_1080p_raw.mp4'; O='TossJet_321_1080p_NoMusic.mp4'; SR=48000
+R='TossJet_321_1080p_raw.mp4'; O='TossJet_321_1080p_v2_NoMusic.mp4'; SR=48000
 SEG=[(9,37),(64,79),(87,95),(110,193)]; COVER=set(range(14,95))-{71}
 cap=cv2.VideoCapture(R); F=[]
 while True:
@@ -27,5 +27,5 @@ for w,t in ((three,at(10)-.02),(two,at(66)-.03),(one,at(121)-.05)):
 mix[-s(.15):]*=np.linspace(1,0,s(.15))[:,None]; mix*=min(1,.89/np.abs(mix).max()); mix.astype(np.float32).tofile('/tmp/mix321.f32')
 p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','24','-i','pipe:0','-f','f32le','-ar',str(SR),'-ac','2','-i','/tmp/mix321.f32','-c:v','libx264','-crf','15','-preset','medium','-pix_fmt','yuv420p','-af','volume=3.5dB,alimiter=limit=0.84:level=false','-c:a','aac','-b:a','192k','-movflags','+faststart',O],stdin=subprocess.PIPE)
 G=lambda i: cover(F[i]) if i in COVER else F[i]
-for i in idx: p.stdin.write((cv2.addWeighted(G(78),.45,G(87),.55,0) if i==87 else G(i)).tobytes())
+for i in idx: p.stdin.write((cv2.addWeighted(G(78),.45,G(87),.55,0) if i==87 else cv2.addWeighted(G(70),.5,G(72),.5,0) if i==71 else G(i)).tobytes())
 p.stdin.close(); p.wait(); print(total,'three',at(10),'two',at(66),'one',at(121),'reveal',at(131))
