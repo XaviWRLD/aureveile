@@ -30,3 +30,9 @@ Files in `edits/tossjet/broll10/` (videos not in git). True-size check: at the s
 - One more try: 5 `86577b85-e25f-4570-a731-2ffa017eeef5` and 6 `c2fc2673-1402-4de5-81a0-27d81eece979` (jet too big and wrong wing shape in the last second, flying toward the camera), 7 `c3d1c960-47ea-4174-ac78-dcbdc71262d9` (jet twice too big in the middle), 10 `b7674989-686a-4d3c-91d3-b7e74de61428` (jet about twice too big in his hand).
 - Lesson: the jet grows and changes shape when it turns toward the camera. Ask for it to fly across the frame or away, never toward the camera.
 - Photo references: 4 = upload `3c783a25-0293-4102-b8ad-ea0745b218e3`, 7 = upload `ef0bbbc9-0046-4d5e-bbe0-75fbe8cd2842`, 1 = `bc862599-8475-401e-a72a-b60691cbd3b6`, 8 = `fff02b57-5b77-4430-af99-60637181bdbb`, 10 = `a07e1f66-535f-4bd4-9857-88e2f2a62f48`.
+
+### 1080p finals (27 Dec 2026, 96 credits; user dropped clip 5 as boring)
+Files `*_1080p_NoMusic.mp4` (not in git), sound raised only, no music or text yet.
+- 1 `14d127ac-19f3-4871-a720-4010398c537b` good. 3 `2a8c70ec-53d3-4acd-9ca7-8724714e902b` good (jet looks olive in shadow). 7 `a5644054-a0bb-4872-845b-a6094654a9d6` good, size problem fixed. 6 `64a974d1-a34b-43ef-99d0-199e3b5821c1` good, nose hidden or grey from behind.
+- 2 `4e2f7290-f168-4d1b-bf86-d3b1e59f1514` jet looks bigger than real (close to a wide lens). 4 `c07346ef-c93a-451e-bf94-fe4f400c63da` porch shot good; on the lawn the jet is about a third too big and its wings turn straight, like a propeller plane.
+- Not made in 1080p: 8, 9, 10.
