@@ -24,3 +24,9 @@ Files in `edits/tossjet/broll10/` (videos not in git). True-size check: at the s
 - Photos: 01, 04, 07, 08 replaced by `_v2`. Use the `_v2.jpg` as video references for 04 and 07 (retouched by `retouch_v2.py`).
 - Good 480p drafts: 2 doorbell `7619f306-4a1e-4f4e-bce3-41ef7513cd48`, 3 ball drop `6a8fa1e9-3439-4b31-80a9-2ecb8c0f1344`, 9 red barn `e7bb3d66-67a7-4ce7-93ff-53670c3b444e`, 10 throw `590cea6d-4030-43a9-b58d-829a60b356ff`.
 - Redo: 1, 5, 7 jet too small; 4 boy looks about 12 in the second shot; 6 jet pops up at ground level next to him; 8 odd mark in the lens at the end.
+
+### Round 2 (27 Dec 2026, 480p, always someone on the remote)
+- Ready for 1080p: 1 `69c3c645-e3ff-4715-9d97-7a49a96eec4b`, 4 `8b8fa7f5-d558-4ce3-bbf6-05cd653f1360`, 8 `a03e4b27-c30b-4822-bf20-d1b3585fde0a`, plus 2, 3 and 9 from round 1. The round mark in the lens in 8 is the reflection of her coffee lid.
+- One more try: 5 `86577b85-e25f-4570-a731-2ffa017eeef5` and 6 `c2fc2673-1402-4de5-81a0-27d81eece979` (jet too big and wrong wing shape in the last second, flying toward the camera), 7 `c3d1c960-47ea-4174-ac78-dcbdc71262d9` (jet twice too big in the middle), 10 `b7674989-686a-4d3c-91d3-b7e74de61428` (jet about twice too big in his hand).
+- Lesson: the jet grows and changes shape when it turns toward the camera. Ask for it to fly across the frame or away, never toward the camera.
+- Photo references: 4 = upload `3c783a25-0293-4102-b8ad-ea0745b218e3`, 7 = upload `ef0bbbc9-0046-4d5e-bbe0-75fbe8cd2842`, 1 = `bc862599-8475-401e-a72a-b60691cbd3b6`, 8 = `fff02b57-5b77-4430-af99-60637181bdbb`, 10 = `a07e1f66-535f-4bd4-9857-88e2f2a62f48`.
