@@ -48,6 +48,9 @@ Written 26 Dec 2026. Store facts were checked against the live store on that dat
 | Remote | 11.5 x 10 cm. Left stick power, right stick steer, middle button on/off | [ASK] same listing, may be shared |
 | Battery, charging, flight time, range, lights, weight | Unknown | [ASK] |
 
+**How it flies (27 Dec 2026, from seller pages and an unofficial manual for the similar FX620; nothing found for the FX520, confirm on our sample):** 1) charge and connect the jet's battery, 2) turn on the remote, 3) move the power stick fully up and down to pair, 4) push the power stick up so the propellers spin, 5) toss it gently, nose slightly up, into the wind, 6) keep flying it with the remote the whole time, 7) power down to glide in and land on grass. It does NOT fly by itself after the toss. In videos: propellers already spinning before the toss, and someone always has both hands on the remote while it is in the air.
+Sources: manuals.plus/ae/1005005913262187, rcdrone.top/products/fx-620-su-35.
+
 **It's a glider-type plane, not a drone.** Nothing we saw says it can hover, stop in the air or fly in a living room.
 
 ### Numbers from other sources: use as questions, not as claims
