@@ -17,3 +17,4 @@ Remake of a ZapTag Reel (12 s): a boy drops a PS5 in Walmart because he sees the
 - `build_v2.py`: song Opalite (user's mp3, not in git), drop at 181.48 s on the first cut, 124.95 bpm, cuts 3.23, 5.17, 6.6, 8.03, 9.0, 10.43, 12.37 s, CTA from 9.9 s.
 - Hook 1080p `d686f3fb-e9a2-4fee-b105-74eecae6433c` (16 credits), set the start time so the PS5 lands at about 0.93 s.
 - Finished 28 Dec 2026: `TossJet_PS5drop_v2_1080p_Opalite.mp4` and `_NoMusic.mp4` (not in git), hook start 0.80 s. Post NoMusic with the song added in the app.
+- v3 (28 Dec 2026, user): the CTA replaces the Walmart line at 7.0 s, same place, to the end. Files `TossJet_PS5drop_v3_1080p_*`. The Walmart line must stay from 3.2 to 7 s.

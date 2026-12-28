@@ -1,6 +1,6 @@
 """PS5 drop Reel v2: song drop on the first cut, cuts on the beat, second text corrects the Walmart scene.
 usage: build_v2.py <hook.mp4> <hook_start_s> <song.mp3> <Montserrat_600SemiBold.ttf> <workdir> <out_prefix>
-Text 2 (Walmart does not sell it, we do) must follow the store shot at once and stay to the end."""
+Text 2 (Walmart does not sell it, we do) must follow the store shot at once and stay until the CTA replaces it at 7 s."""
 import sys,subprocess
 from PIL import Image,ImageDraw,ImageFont
 HK,H0,SONG,FT,W,OUT=sys.argv[1:7]; H0=float(H0)
@@ -18,7 +18,7 @@ C=[(HK,H0,None,0,1.9,1),
 (B%'08_sunglasses',2.1,None,4,1.0,1)]
 cuts=[0,HOOK]; b=0
 for c in C[1:]: b+=c[3]; cuts.append(r(HOOK+b*BEAT))
-T=cuts[-1]; CTA=r(T*.8)
+T=cuts[-1]; CTA=7.0
 def run(*c): subprocess.run(['ffmpeg','-nostdin','-v','error','-y',*c],check=True)
 def emoji(ch,s):
     im=Image.new('RGBA',(136,128),(0,0,0,0)); ImageDraw.Draw(im).text((0,0),ch,font=ImageFont.truetype(EM,109),embedded_color=True)
@@ -33,7 +33,7 @@ def text(name,lines,cy,s):
     out.save(f'{W}/{name}.png')
 text('hook',[('Every boy mom NEEDS this',''),('instead of more iPad','🤩✈')],352,54)
 text('after',[('Actually, Walmart doesn’t',''),('sell it. We do','😉✈')],352,54)
-text('cta',[('Comment “JET”',''),('for the link','💗⬇')],1190,72)
+text('cta',[('Comment “JET”',''),('for the link','💗⬇')],352,68)
 I=[];fc=''
 for i,(f,a,l,_,g,z) in enumerate(C):
     o=cuts[i+1]-cuts[i]; l=l or o; k=l/o; I+=['-ss',str(a),'-t',str(l+.05),'-i',f]
@@ -43,7 +43,7 @@ n=len(C); fc+=''.join(f'[v{i}][a{i}]' for i in range(n))+f'concat=n={n}:v=1:a=1[
 run(*I,'-filter_complex',fc,'-map','[v]','-map','[a]','-c:v','libx264','-crf','14','-preset','veryfast','-c:a','pcm_s16le',f'{W}/cut.mov')
 e=HOOK-.005
 run('-i',f'{W}/cut.mov','-i',f'{W}/hook.png','-i',f'{W}/after.png','-i',f'{W}/cta.png','-filter_complex',
-f"[0:v][1:v]overlay=enable='lt(t,{e})'[x];[x][2:v]overlay=enable='gte(t,{e})'[y];[y][3:v]overlay=enable='gte(t,{CTA-.005})',format=yuv420p[v]",'-map','[v]','-map','0:a','-c:v','libx264','-crf','17','-preset','medium','-c:a','copy',f'{W}/txt.mov')
+f"[0:v][1:v]overlay=enable='lt(t,{e})'[x];[x][2:v]overlay=enable='between(t,{e},{CTA-.01})'[y];[y][3:v]overlay=enable='gte(t,{CTA-.005})',format=yuv420p[v]",'-map','[v]','-map','0:a','-c:v','libx264','-crf','17','-preset','medium','-c:a','copy',f'{W}/txt.mov')
 L='alimiter=limit=0.8:level=false'; E=['-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart']
 run('-i',f'{W}/txt.mov','-af',f'volume=5dB,{L}',*E,f'{OUT}_NoMusic.mp4')
 run('-i',f'{W}/txt.mov','-ss',str(DROP-HOOK),'-t',str(T),'-i',SONG,'-filter_complex',
