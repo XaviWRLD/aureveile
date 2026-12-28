@@ -6,3 +6,9 @@ Remake of a ZapTag Reel (12 s): a boy drops a PS5 in Walmart because he sees the
 - Boy looks 15-16 (jet boxes seen say 14+).
 - Timeline: 0-3 s store, 3-5 unboxing, 5-6.5 red barn (9), 6.5-8 missed shot lawn part (6), 8-10.5 snow day (7) and ball drop (3), 10.5-12 sunglasses (8).
 - Store photo: `0c2b0ac5-1a45-46d8-a4bf-5feb6f24e61b` (`01_store.jpg`). Not used: outdoor photo `705de238-eebf-48d2-be6e-3acaa9990019`.
+
+## Draft 1 (28 Dec 2026)
+- Hook test 480p `a4f64ab8-2d29-4756-b724-c0aeefe8c1f8`: good. Used from 0.77 s so the PS5 lands at 0.93 s, like theirs.
+- `build_draft.py`: their exact cuts (3.23, 5.27, 6.53, 7.87, 9.13, 10.5, 12.03 s), one hook line on screen the whole time: "Every boy mom NEEDS this / instead of more iPad 🤩✈️".
+- "TheirSound" is for judging the feel only: it has their laser effects from about 6.6 s. Post the NoMusic version with a song added in the app.
+- To do: hook in 1080p (16 credits), then rebuild with the new file.
