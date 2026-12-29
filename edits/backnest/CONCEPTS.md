@@ -48,3 +48,9 @@ Open: supplier must confirm back use (listing says prone) and exact size. NEST n
 
 ## Pillow size (user feedback, 29 Dec 2026)
 The pillow is TOO BIG in all four photos: it runs from his head to his thighs, and the covered object in the hooks is nearly as tall as she is. In the Snugly Reel it runs from the head to about the waist, about shoulder width, and one person swings it in with her arms. Use that until the supplier size is known (their Reel may be AI too, so it is not proof). Do not use the four current photos as size references for video. Exact size is on the first picture of the AliExpress listing.
+
+### v2 photos (smaller pillow, head to waist)
+- `60_hook_v2` 97bb19b5-11cd-40a4-be05-992e4c412f04: good.
+- `30_hook_v2` 87ae7b06-f505-4864-a3ac-fff2535c55b7: good; bundle looks a little flat, ask for a thicker one in the video prompt.
+- `30_pillow_v2` e775e620-7afd-4bc7-a7f2-af6275b515ef: good, use as size reference.
+- `60_pillow_v2` f18b62ee-5681-443f-aee4-065b971a963d: size right, scene WRONG (bed in the living room, she still holds the full big bundle). Redo by editing the first `60_pillow` photo: only shrink the pillow.
