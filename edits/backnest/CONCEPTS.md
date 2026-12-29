@@ -45,3 +45,6 @@ New photo needed for clip 1: replace the white sheet (reads like a body) with a 
 480p HappyWan: 3 s = 3 credits (checked). 10 clips = 30, plus 1 photo = 2. Total 32.
 Photos: `60_hook` d003654e-baad-4920-99e7-923016d79e6c, `30_hook` 1781ac22-9c7d-4a23-95a8-eaeae8b457bc, `60_pillow` 81745f1c-f102-4d11-bc08-5224786f367a, `30_pillow` dd164a34-be53-46d8-b711-31b884e44b88.
 Open: supplier must confirm back use (listing says prone) and exact size. NEST needs a DM automation before posting.
+
+## Pillow size (user feedback, 29 Dec 2026)
+The pillow is TOO BIG in all four photos: it runs from his head to his thighs, and the covered object in the hooks is nearly as tall as she is. In the Snugly Reel it runs from the head to about the waist, about shoulder width, and one person swings it in with her arms. Use that until the supplier size is known (their Reel may be AI too, so it is not proof). Do not use the four current photos as size references for video. Exact size is on the first picture of the AliExpress listing.
