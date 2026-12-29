@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="mt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L-imħadda Backnest | Serraħ dahrek fis-sodda</title>
+<meta name="description" content="Imħadda waħda biex toqgħod nofsok bilqiegħda fis-sodda. €69.95, kunsinna f’Malta u Għawdex.">
+<style>
+@font-face{font-family:F;src:url(fraunces.woff2);font-weight:600}
+@font-face{font-family:I;src:url(inter-Regular.woff2);font-weight:400}
+@font-face{font-family:I;src:url(inter-SemiBold.woff2);font-weight:600}
+:root{--n:#13264D;--b:#4A7CC9;--bd:#2F5FA8;--bg:#F8FAFF;--p:#E6EEFA;--t:#42506B;--l:#D3DEF0}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 I,system-ui,sans-serif;color:var(--n);background:var(--bg);padding-bottom:84px}
+h1,h2{font-family:F,Georgia,serif;font-weight:600;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:34px}h2{font-size:29px;margin-bottom:14px}h3{font-size:18px;font-weight:600}
+p{color:var(--t)}img{display:block;width:100%}
+.w{max-width:1120px;margin:auto;padding:0 20px}
+header{border-bottom:1px solid var(--l)}header .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:600 24px F,serif;color:var(--n);text-decoration:none}.logo img{width:36px}
+header span{font-size:14px;color:var(--t)}
+.top{display:grid;gap:26px;padding-top:20px;padding-bottom:56px}
+.main{aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--p)}
+.main img{height:100%;object-fit:cover}.main.cut img{object-fit:contain;mix-blend-mode:multiply}
+.th{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.th button{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;background:var(--p);aspect-ratio:1;cursor:pointer}
+.th img{height:100%;object-fit:cover}.th .c img{mix-blend-mode:multiply}.th [aria-pressed=true]{border-color:var(--b)}
+.lead{font-size:18px;margin:12px 0 18px}.price{font:600 32px F,serif;margin-bottom:18px}
+.lab{font-weight:600;font-size:15px;margin-bottom:8px}
+.col{display:flex;gap:10px;margin-bottom:18px}
+.col button{flex:1;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 14px;font:400 16px I;color:var(--n);background:#fff;border:1.5px solid var(--l);border-radius:12px;cursor:pointer}
+.col [aria-checked=true]{border-color:var(--n);box-shadow:inset 0 0 0 1px var(--n)}
+.col i{width:24px;height:24px;border-radius:50%;flex:none}
+.buy{display:block;width:100%;min-height:58px;border:0;border-radius:14px;background:var(--bd);color:#fff;font:600 18px I;cursor:pointer}
+.buy:hover{background:var(--n)}:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.facts{list-style:none;padding:0;margin-top:18px;border-top:1px solid var(--l)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--l);font-size:15.5px}.facts span{color:var(--t)}.facts b{font-weight:600;text-align:right}
+mark{background:#FFE58A;color:#4a3a00;padding:1px 6px;border-radius:5px;font-weight:600}
+section{padding:60px 0}.dark{background:var(--n)}.dark h2{color:#fff}.dark p{color:#C6D3EA;font-size:19px;max-width:34em}.dark p+p{margin-top:16px}
+.two{display:grid;gap:30px;align-items:center}.two>img{border-radius:18px}
+.feat>div{padding:16px 0;border-top:1px solid var(--l)}.feat p{margin-top:3px}
+.pale{background:var(--p)}ol{list-style:none;padding:0;counter-reset:s;display:grid;gap:22px;margin-top:22px}
+ol li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:4px 14px}ol li:before{content:counter(s);font:600 34px/1 F,serif;color:var(--b);grid-row:span 2}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:16px}th,td{text-align:left;padding:14px 10px 14px 0;border-bottom:1px solid var(--l);vertical-align:top;width:50%}td+td,th+th{padding-left:14px;background:#fff;color:var(--n)}td{color:var(--t)}th{font-weight:600}
+.honest{max-width:38em}.honest p+p{margin-top:12px}
+details{border-top:1px solid var(--l)}details:last-child{border-bottom:1px solid var(--l)}
+summary{padding:17px 0;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:24px;line-height:1;color:var(--b)}[open] summary:after{content:"–"}details p{padding:0 0 18px;max-width:38em}
+.end{text-align:center}.end .buy{max-width:420px;margin:22px auto 0}.end p{max-width:30em;margin:auto}
+footer{border-top:1px solid var(--l);padding:26px 0;font-size:14.5px;color:var(--t)}
+.bar{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--l);padding:10px 16px;display:flex;align-items:center;gap:14px;z-index:5}.bar b{font:600 21px F,serif}.bar .buy{min-height:52px;font-size:17px}
+#msg{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--n);color:#fff;padding:13px 18px;border-radius:12px;font-size:15px;width:max-content;max-width:88vw;opacity:0;pointer-events:none;transition:opacity .2s;z-index:6}#msg.on{opacity:1}
+@media(min-width:860px){body{padding-bottom:0}.bar{display:none}.top{grid-template-columns:1.05fr 1fr;gap:56px;padding-top:36px;padding-bottom:80px;align-items:start}h1{font-size:48px}h2{font-size:40px}section{padding:88px 0}.two{grid-template-columns:1fr 1fr;gap:64px}ol{grid-template-columns:repeat(3,1fr);gap:36px}.main{aspect-ratio:1}#msg{bottom:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><div class="w"><a class="logo" href="#"><img src="mark.svg" alt="">Backnest</a><span>Malta u Għawdex</span></div></header>
+<main>
+<div class="w top">
+ <div><div class="main" id="main"><img id="big" src="life.jpg" alt="Raġel jistrieħ nofsu bilqiegħda fis-sodda fuq l-imħadda Backnest griża"></div>
+  <div class="th" id="th">
+   <button aria-pressed="true" aria-label="L-imħadda fis-sodda"><img src="life.jpg" alt=""></button>
+   <button aria-pressed="false" aria-label="Mill-qrib"><img src="close.jpg" alt=""></button>
+   <button class="c" aria-pressed="false" aria-label="Kulur griż"><img src="gray.jpg" alt=""></button>
+   <button class="c" aria-pressed="false" aria-label="Kulur blu u krema"><img src="blue.jpg" alt=""></button></div></div>
+ <div><h1>Serraħ dahrek, nofsok bilqiegħda, fis-sodda tiegħek</h1>
+  <p class="lead">L-imħadda Backnest hija biċċa waħda, magħmula għal min ma jsibx kif joqgħod meta jimtedd ċatt.</p>
+  <div class="price">€69.95</div>
+  <div class="lab" id="cl">Agħżel il-kulur</div>
+  <div class="col" role="radiogroup" aria-labelledby="cl">
+   <button role="radio" aria-checked="true" data-i="2"><i style="background:linear-gradient(135deg,#4b4b4b 50%,#a6a6a6 50%)"></i>Griż</button>
+   <button role="radio" aria-checked="false" data-i="3"><i style="background:linear-gradient(135deg,#9FB2D9 50%,#EADFD2 50%)"></i>Blu u krema</button></div>
+  <button class="buy">Ixtri issa</button>
+  <ul class="facts"><li><span>Kunsinna</span><b>Malta u Għawdex, <mark>X–Y ijiem</mark></b></li><li><span>Ħlas</span><b>Online, meta tordna</b></li><li><span>Tibdil tal-fehma</span><b>14-il jum minn meta tirċeviha</b></li></ul>
+ </div>
+</div>
+<section class="dark"><div class="w"><h2>Għajjien mejjet, u xorta ma tistrieħx?</h2>
+ <p>Tintefa’ fis-sodda u dahrek ma jħallikx. Iddur fuq ġenb. Iddur fuq l-ieħor. Fl-aħħar tqum u tispiċċa fuq is-sufan, nofsok bilqiegħda.</p>
+ <p>Tipprova b’żewġ imħaded wara dahrek. Waħda taqa’, l-oħra tiżloq, u wara għaxar minuti terġa’ tibda mill-ġdid.</p></div></section>
+<section><div class="w two"><img src="close.jpg" alt="L-imħadda żgħira żżomm ir-ras u l-għonq" loading="lazy">
+ <div><h2>Kif inhi magħmula</h2><div class="feat">
+  <div><h3>Għolja minn wara</h3><p>Biex toqgħod nofsok bilqiegħda, minflok mimdud ċatt.</p></div>
+  <div><h3>Fonda fin-nofs</h3><p>Biex dahrek ikollu fuqiex iserraħ.</p></div>
+  <div><h3>Imħadda żgħira għal rasek</h3><p>Tgħolliha, tniżżilha jew tneħħiha. Tagħmilha kif tiġi komdu.</p></div>
+  <div><h3>Memory foam u qiegħ kontra ż-żliq</h3><p>Ratba meta tistrieħ fuqha, u magħmula biex ma tiċċaqlaqx malajr.</p></div></div></div></div></section>
+<section class="pale"><div class="w"><h2>Lesta f’minuta</h2><ol>
+ <li><h3>Poġġiha fuq is-sodda</h3><p>In-naħa l-għolja tmiss mal-headboard.</p></li>
+ <li><h3>Irranġa l-imħadda ż-żgħira</h3><p>Għolliha jew niżżilha sakemm rasek tiġi komda.</p></li>
+ <li><h3>Mil lura u strieħ</h3><p>Għat-TV, għall-ktieb, jew biex tieħu nifs wara ġurnata twila.</p></li></ol></div></section>
+<section><div class="w two"><div><h2>Muntanja mħaded, jew waħda biss?</h2>
+ <table><thead><tr><th scope="col">Żewġ imħaded</th><th scope="col">Backnest</th></tr></thead><tbody>
+ <tr><td>Jiżolqu minn wara dahrek</td><td>Biċċa waħda, b’qiegħ kontra ż-żliq</td></tr>
+ <tr><td>Tirranġahom kull ftit</td><td>Tpoġġiha darba u tistrieħ</td></tr>
+ <tr><td>Rasek ma jkollhiex postha</td><td>Imħadda żgħira apposta għal rasek</td></tr></tbody></table></div>
+ <div class="honest"><h2>Ngħidulek il-verità</h2><p>Il-Backnest mhix kura u mirakli ma nwegħdux. Hija sempliċement mod iktar komdu kif tistrieħ fis-sodda.</p><p>Jekk l-uġigħ f’dahrek hu qawwi jew ilu sejjer, kellem lit-tabib tiegħek.</p></div></div></section>
+<section class="pale"><div class="w two" style="align-items:start"><div><h2>Mistoqsijiet</h2>
+ <details open><summary>Kemm hi kbira?</summary><p><mark>Twal × wisa’ × għoli f’ċm</mark>. Kejjel is-sodda tiegħek qabel tordna.</p></details>
+ <details><summary>Kemm iddum biex tasal?</summary><p><mark>X–Y ijiem</mark> f’Malta u Għawdex. Nibagħtulek email malli titlaq.</p></details>
+ <details><summary>Tfejjaq l-uġigħ fid-dahar?</summary><p>Le, u ma rridux ngħidulek mod ieħor. Hija mħadda għall-kumdità, mhux trattament.</p></details>
+ <details><summary>Nista’ nużaha barra mis-sodda?</summary><p>Iva, fuq is-sufan ukoll, sakemm ikollok xi ħaġa soda warajha.</p></details>
+ <details><summary>U jekk ma togħġobnix?</summary><p>Għandek 14-il jum minn meta tirċeviha biex tbiddel fehmtek. Iktbilna u ngħidulek kif tibgħatha lura.</p></details></div>
+ <div class="end"><h2>Illejla, agħti ċans lil dahrek jistrieħ</h2><p>€69.95, bil-kunsinna f’Malta u Għawdex.</p><button class="buy">Ixtri issa</button></div></div></section>
+</main>
+<footer><div class="w">Backnest Malta. Għajnuna: <mark>email u numru tat-telefon</mark></div></footer>
+<div class="bar"><b>€69.95</b><button class="buy">Ixtri issa</button></div>
+<div id="msg" role="status">Din hija prova. Il-ħlas għadu mhux imqabbad.</div>
+<script>
+const T=[...document.querySelectorAll('#th button')],C=[...document.querySelectorAll('.col button')],big=document.getElementById('big'),M=document.getElementById('main');
+const alt=['Raġel jistrieħ nofsu bilqiegħda fis-sodda fuq l-imħadda Backnest griża','L-imħadda Backnest mill-qrib','L-imħadda Backnest griża','L-imħadda Backnest blu u krema'];
+function show(i){T.forEach((b,j)=>b.setAttribute('aria-pressed',i==j));big.src=T[i].querySelector('img').src;big.alt=alt[i];M.classList.toggle('cut',i>1)}
+function pick(b){C.forEach(x=>x.setAttribute('aria-checked',x==b));show(+b.dataset.i)}
+T.forEach((b,i)=>b.onclick=()=>i>1?pick(C[i-2]):show(i));C.forEach(b=>b.onclick=()=>pick(b));
+let h;document.querySelectorAll('.buy').forEach(b=>b.onclick=()=>{const m=document.getElementById('msg');m.classList.add('on');clearTimeout(h);h=setTimeout(()=>m.classList.remove('on'),2600)});
+</script></body></html>

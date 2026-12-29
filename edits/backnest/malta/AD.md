@@ -5,3 +5,6 @@ Before running: native Maltese speaker proofreads; supplier confirms back use an
 
 ## v2 (user, 30 Dec 2026)
 No cash on delivery: online payment only. Angle: people whose back hurts lying flat, promise = comfort, with an open line that it is not a treatment. The supplier listing only says "relieve neck and arm fatigue", nothing on back pain. Button goes to a shop page (needs one).
+
+## Product page (30 Dec 2026)
+`backnest-malta.html` (built by `build_page.py` from `page_src.html` + `page/`). Preview only, no checkout. Yellow marks = facts still needed: delivery time, size, contact. Before launch: supplier confirms back use, memory foam and anti-slip base; swap the AI photos for real ones; native proofread. Not on any Shopify store.
