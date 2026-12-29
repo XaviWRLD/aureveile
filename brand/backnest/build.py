@@ -1,7 +1,7 @@
 """Backnest logo set. usage: build.py <Fraunces_600SemiBold.ttf> <workdir>  (then render the html files with a browser)"""
 import sys,base64
 F,W=sys.argv[1:3]; f=base64.b64encode(open(F,'rb').read()).decode()
-CLAY,CREAM,INK='#C8674A','#FFF6EA','#3A211A'
+CLAY,CREAM,INK='#4A7CC9','#F8FAFF','#13264D'
 def mark(person,nest): return f'<g fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="58" cy="46" r="20" fill="{person}"/><path d="M62 84 C68 112 84 128 104 126 C122 124 130 100 146 98 C158 97 164 108 172 122" stroke="{person}" stroke-width="21"/><path d="M27 82 C28 138 62 166 108 166 C142 166 168 158 186 146" stroke="{nest}" stroke-width="17"/></g>'
 css='<style>@font-face{font-family:F;src:url(data:font/ttf;base64,'+f+')}*{margin:0}body{font-family:F;font-weight:600}</style>'
 def page(n,w,h,bg,body): open(f'{W}/{n}.html','w').write(f'{css}<body style="width:{w}px;height:{h}px;background:{bg}">{body}')
