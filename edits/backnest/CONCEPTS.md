@@ -54,3 +54,8 @@ The pillow is TOO BIG in all four photos: it runs from his head to his thighs, a
 - `30_hook_v2` 87ae7b06-f505-4864-a3ac-fff2535c55b7: good; bundle looks a little flat, ask for a thicker one in the video prompt.
 - `30_pillow_v2` e775e620-7afd-4bc7-a7f2-af6275b515ef: good, use as size reference.
 - `60_pillow_v2` f18b62ee-5681-443f-aee4-065b971a963d: size right, scene WRONG (bed in the living room, she still holds the full big bundle). Redo by editing the first `60_pillow` photo: only shrink the pillow.
+
+### Final photo set for the drafts
+- 60s: `60_hook_v2` 97bb19b5-11cd-40a4-be05-992e4c412f04, `60_pillow_v3` d771e199-60d7-41d1-9a05-e3fd241f98b7 (pajama plaid picked up thin red lines; ask for the hook's navy/black/white plaid).
+- 30s: `30_hook_v3` f353fce5-5e13-4ca7-9bb0-1a74e7ead6ed, `30_pillow_v2` e775e620-7afd-4bc7-a7f2-af6275b515ef.
+- Do not use the older versions as video references.
