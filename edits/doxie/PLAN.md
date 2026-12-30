@@ -23,3 +23,6 @@ Rules: only ice on screen, never the press box. Same elderly red dachshund with 
 Song: 132.3 bpm (beat 0.4535 s); chorus from ~48 s, strongest hits at 51.17, 54.79, 58.42 s.
 HappyWan: 1080p = 4 cr/s, 480p = 1 cr/s.
 Photos: D husband 37ac54f6-4196-429b-9702-9f77286d88ac, F party d6168ab1-cddf-45f5-8c84-556e6c9556af. 480p clips: E 0e33eae9-5b1d-4093-bb30-57b1733f5590, NYE plops a9a221c6-0d40-4850-ada1-a677429fcc13, NYE CTA ba501628-691f-4519-9241-11078a008e49.
+D 67d4f619-fe50-428a-ad10-9b5f15b7e34c, F 8d67afff-c664-4255-a391-94cd91521397.
+
+Redrafts at 480p: E2 1189fc80-ff72-4e3e-a592-084d5fd165a4 (closer, no tongue on the glass), F2 ebdc7d8d-bda5-4e48-9590-aa1a18f6d1d3 (closer, livelier dog, no bottle). D passed. D final text: "My husband said no more doxies. So I got 12 😂" on his shirt, never over the ice. In the 1080p prompt keep the dog tail out of frame. Edit: build_nye.py.
