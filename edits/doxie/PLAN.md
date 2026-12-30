@@ -5,6 +5,8 @@ Product look (pink lid, clear box, stopper) follows the competitor Reel; match i
 |---|---|---|
 | 00_opening_v2 (main) | He's been waiting for this all day | 909db345-0cb2-4e59-a094-6d04cdda6f17 |
 | 01_babies (A) | He thinks these are his babies | b66e8a12-4108-452f-b0b6-d721de80f7a5 |
-| 02_race (B) | Our dachshund takes the Sunday wiener race very seriously | 533bf512-f627-42e9-be12-e3087f0a0b63 |
+| 02_race_v2 (B, low end raised, 3 iced teas) | Our dachshund takes the Sunday wiener race very seriously | 5b811385-acd0-42b4-b8c9-d9e21b8e968c |
 | 03_mom (C) | We made mom 12 tiny versions of her favorite child | 564c977f-617e-4360-af3a-c38aa6e8a5d5 |
 Fixes for the retakes: 01 lid must be smooth and the ice in a messy pile (now stacked like the competitor); 02 ice dogs too small, pitcher not at the end of the track; 03 ice dogs hard to see, mom looks sad. nano_banana_3 supports native 8K. User wants 8K and maximum realism.
+
+480p drafts, 5 s each, happy_wan (5 credits each): main c78983e4-ef2b-4b8f-a31d-60937222c946, A ee3bff1f-5384-4d5e-ab82-49b1eb0cb946, C 6cd6b326-e8a9-4e69-9a27-72297cf654d1, B e3b6a008-a9d0-4bd7-a4b8-bebc183fa180.
