@@ -63,6 +63,7 @@
 - Tracking page /pages/track-order: goes to Track123 (/apps/track123) once that app is installed, uses 17TRACK until then.
 - Not on the site until confirmed: battery details, flight time, lights, box contents, return terms.
 - Target: US boy moms. CTA keyword: JET.
+- Results 30 Dec 2026 (IG grid screenshot, newest first; post ages unknown, so newer ones may still grow): "Every boy mom NEEDS this instead of more iPad" store aisle 450, same video again 144; "Would your dog try to catch this?" 119; "Wives, hide this from your husband" (box in hands) 122; "Boy moms, guess what's under here" blanket on a pallet 120; "Boy moms, I took his phone today" (view from inside the cookie jar) 2,823; "Wives, do NOT buy your husband this" (dark window blinds) 1,759; "Boy moms, 100 planes..." (paper planes off a deck) 830; "Boy moms, this beats another video game" (cutting orange wrap) 1,234. Read: a story or unusual camera spot beats showing the jet or box first. The aisle Reel shows a Walmart sign and a PS5 next to stacked TossJet boxes: TossJet is NOT sold there, don't post or reuse it.
 
 ## Content
 - Facebook Reels perform best (474k-view winner). Facebook captions: story-style, specific ICP, "Tag them 👇 Link in comments", max 4 Facebook-relevant hashtags (no TikTok tags like #TikTokMadeMeBuyIt).
