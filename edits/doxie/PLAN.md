@@ -30,3 +30,8 @@ E2 and F2 passed at 480p. F text: "12 wiener dogs just crashed our party 🎉".
 1080p finals (88 cr): D 671ff644-342d-4f85-86b9-e6abb35d205e, E 69cc329e-3ecd-4e68-aa09-63f036977d1f, F 2f8e3542-6c81-47ac-a371-7e02c3720377, plops c17eb3e8-2035-4735-b0ff-cfb650dc4b2d, CTA 0a302838-884a-4bf8-97e3-8a24fdc1cc2b. New takes = new timings: re-measure every event before running build_nye.py with tag 1080.
 1080p finals built and sent 30 Dec 2026: NYE_{D,E,F}_*_1080_{HappyNewYear,NoMusic}.mp4 (10-11 s, not in git). In-app song start points (D / E / F): 45.27 / 46.36 / 46.51 s, so the chorus (47.54 s) lands on the laugh / plop / splash. Song placement not yet confirmed by ear.
 Lesson: at 1080p HappyWan renders a new take, so timings and framing change every time.
+
+## Tray Reel "coffee doxies" (30 Dec 2026)
+Product: flat pink silicone tray, 9 cavities (3x3), upload 37a03052-a9a1-44a8-9649-131d3ee5fd0d. It makes FLAT smooth silhouettes: one front leg, one back leg, no ears. Never show round four-legged figures for it; it also means the A-F Reels (rounded four-legged ice, "12") do not match this tray.
+Idea: the tray alone has little wow, so it is on screen about 2 s; the wow is frozen COFFEE doxies the same color as a real chocolate doxie, melting into milk. Hook: "I froze my coffee into 9 of him 😭". Coffee always out of the dog's reach (caffeine is toxic to dogs).
+Photos v1 (rejected: wrong ice shape): 7cb21230-7214-4c57-9fb0-e5e073b08ba5, 89cdb302-36b6-46af-89e8-0edce3f63755, 1065a39d-f579-4674-834f-c4f87ff28a25.
