@@ -77,3 +77,4 @@ Why: the most-viewed Reels so far opened on an odd scene with an unanswered ques
 A: phone goes in a sealed waterproof pouch, seen in the ice. C: never fly over people or the road; the jet stays over the open field.
 Batch 3 photos (30 Dec 2026, `batch3/`): A 46ea469d-6b5a-4e67-a31d-16183739ff46, B ff25fc91-95cb-4de0-afc1-865b563d3935, C df56104c-00b7-4ee7-9933-b56e5671b8bb.
 480p drafts, 12 s each: A 4e1fd678-9fdc-4167-9746-d64f316d9102, B 46f3b6fa-556c-4be8-800c-370ff77f6890, C cf686b1b-505d-493e-8de8-1d398e54f0c5.
+Draft review (30 Dec 2026): A works without sound; for 1080p keep the jet from flying close to the camera at the end of the flight shot (cut at 8.75 s). B is funny; for 1080p the cap must hide the whole ball in the first frame, and the light indoors should match the sunset. C blocked twice by the generator's safety filter (both refunded), not rendered. Text and CTA: `edits/doxie/build_batch3.py`.

@@ -39,3 +39,4 @@ Photos v2: 20_coffee_twin (a184a4c1-cfde-4a6b-bf10-d5a837e8d35c) great compositi
 Next (waiting for the user's yes, 4 credits): redo 20 and 21. For 21 drop the loose pieces on the table, piece leaves its cavity facing right. Then 480p clips, about 12 credits.
 Photos v3 (used): twin a0d70f8d-2f5e-45c9-b012-0adc57323dce, tray b14c1514-2724-4cc3-a4d4-b52ebe6c0a1e. What fixed the shape: a picture of one bare cavity shape as a reference (brand/doxie-on-ice/piece-shape.jpg, upload 0f72c991-ab2a-42d5-9682-d11dc89c44b8). Use it for every tray shot.
 480p clips: T1 hook 6d129cde-a27d-4371-9205-d0f47a56f7cf (4 s), T2 tray 321dd967-31d1-4770-bb1a-898dcd14c252 (3 s), T3 milk fa73cb37-c74a-41f8-a003-1ca0dc1d8d21 (5 s).
+Draft built with `build_batch3.py` (10 s, no music). For 1080p: the tray clip is the weak one (pieces drift, a fourth gets four legs), only 1.1-2.36 s is used; ask for one row popping out at once.
