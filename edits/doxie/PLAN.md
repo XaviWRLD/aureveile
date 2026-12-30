@@ -42,3 +42,4 @@ Photos v3 (used): twin a0d70f8d-2f5e-45c9-b012-0adc57323dce, tray b14c1514-2724-
 Draft built with `build_batch3.py` (10 s, no music). For 1080p: the tray clip is the weak one (pieces drift, a fourth gets four legs), only 1.1-2.36 s is used; ask for one row popping out at once.
 1080p: T1 65ec772e-6936-44cc-9e8d-cf8840f3437e, T3 208eccc1-9915-4846-81d8-37b05a377cec, T2 tray from the refilled photo 23_tray_full.jpg (upload 18f2dacd-7b55-4677-8923-951dd4c9eaf0). Song: Be My Baby (drop 130.48).
 1080p song edits: `build_final3.py` (A/B/D). In-app song start: frozen phone Thunderstruck 2:36.9.
+Finals built 30 Dec 2026 (`FINAL_*_{Song,NoMusic}.mp4`, not in git). In-app song starts: husband Can Can 1:41.3, doxies Be My Baby 2:06.9. Tray clip 0afa74fd-cab2-4a90-819e-eb9fe08d1be7: usable only to 1.74 s (landed pieces are lumps). Husband flight shot: a second jet under his arm, only 7.02-8.17 s used, cropped.
