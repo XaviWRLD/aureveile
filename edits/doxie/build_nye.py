@@ -6,7 +6,8 @@ from PIL import Image,ImageDraw,ImageFont
 FT,SONG,W=sys.argv[1:4]; R=sys.argv[4] if len(sys.argv)>4 else '480'
 BEAT=0.45352; CHORUS=47.54; CX=510; ST=8; NOTO='/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'
 # name: file, start, event, end, (hook crop), text lines, text centre y, (screen time before the event), (beat the text leaves, default 6)
-H={'E_nye_old':('E_nye_old',.2,1.28,3.85,'crop=iw*.8:ih*.8:iw*.08:ih*.06',[('Our old man stayed up',None),('till midnight for this','\U0001F979')],1350),
+H={'E_nye_old':('E2_nye_old',.35,1.55,4.75,'eq=brightness=0.04:gamma=1.12:saturation=1.08',[('Our old man stayed up',None),('till midnight for this','\U0001F979')],400,1.2,3),
+ 'F_nye_party':('F2_nye_party',.1,1.12,4.2,None,[('12 wiener dogs just',None),('crashed our party','\U0001F389')],1045,1.02,4),
  # husband: the stare before the laugh runs 1.3x faster so the laugh lands after 5 beats
  'D_nye_husband':('D_nye_husband',.3,3.30,4.95,None,[('My husband said',None),('no more doxies.',None),('So I got 12','\U0001F602')],905,5*.45352,1)}
 P=[1.18,2.10,2.98,3.74]; PIN=.75; CTAPLOP=.20; CTALEN=3.0

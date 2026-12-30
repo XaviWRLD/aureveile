@@ -26,3 +26,5 @@ Photos: D husband 37ac54f6-4196-429b-9702-9f77286d88ac, F party d6168ab1-cddf-45
 D 67d4f619-fe50-428a-ad10-9b5f15b7e34c, F 8d67afff-c664-4255-a391-94cd91521397.
 
 Redrafts at 480p: E2 1189fc80-ff72-4e3e-a592-084d5fd165a4 (closer, no tongue on the glass), F2 ebdc7d8d-bda5-4e48-9590-aa1a18f6d1d3 (closer, livelier dog, no bottle). D passed. D final text: "My husband said no more doxies. So I got 12 😂" on his shirt, never over the ice. In the 1080p prompt keep the dog tail out of frame. Edit: build_nye.py.
+E2 and F2 passed at 480p. F text: "12 wiener dogs just crashed our party 🎉".
+1080p finals (88 cr): D 671ff644-342d-4f85-86b9-e6abb35d205e, E 69cc329e-3ecd-4e68-aa09-63f036977d1f, F 2f8e3542-6c81-47ac-a371-7e02c3720377, plops c17eb3e8-2035-4735-b0ff-cfb650dc4b2d, CTA 0a302838-884a-4bf8-97e3-8a24fdc1cc2b. New takes = new timings: re-measure every event before running build_nye.py with tag 1080.
