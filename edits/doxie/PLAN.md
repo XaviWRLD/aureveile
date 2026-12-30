@@ -14,3 +14,12 @@ Fixes for the retakes: 01 lid must be smooth and the ice in a messy pile (now st
 Draft check (30 Dec): C mom works (best), A babies works (restack the ice in the final), B race works (three dogs, three glasses). Main press failed: lid lifted, ice fell as lumps. Fix: 04_drop photo (job 7936b9d9-e147-4691-832c-a232ef73d828, dachshund-shaped ice falling, lid closed; box too tall, use 00_opening_v2 for the box size) plus a prompt that keeps the lid shut and every piece dachshund-shaped.
 Main press v2 (ea7e71bf-c6a9-484e-892d-524dc0c0f068): doxie shapes and closed lid OK, but two pieces hung in the air and the box was too tall (copied from 04_drop). v3 uses 05_landed (job 417c24d5-e122-4bef-8545-2bc7cb300c1d, low box, ice already landed) as the end state and 00_opening_v2 as the start state. Lesson: never use a mid-air photo as the video reference.
 Main press v3 (ef3230c9-0f66-4dc6-8f4f-da816ad84776) works; go closer in the final. Shared clips: S1 plops f4971be1-fbe6-430d-8a80-ba4a4332012b (4 s), S2 last drop + CTA ea0d2652-8ce3-4113-84ea-5e78d5e5a0da (3 s). Edit: build_drafts.py.
+
+## New Year's Eve split tests (30 Dec 2026) - song: ABBA "Happy New Year" (user's file, not in git)
+Rules: only ice on screen, never the press box. Same elderly red dachshund with white muzzle in all clips. Same middle + CTA so only the hook changes.
+- D "My husband said no more dachshunds in 2027. So I got 12 😂"
+- E "Our old man stayed up till midnight for this 🥹" - photo job 6b60dad4-5dd9-4091-a313-e35738136afa
+- F "12 wiener dogs just crashed our New Year's party 🎉"
+Song: 132.3 bpm (beat 0.4535 s); chorus from ~48 s, strongest hits at 51.17, 54.79, 58.42 s.
+HappyWan: 1080p = 4 cr/s, 480p = 1 cr/s.
+Photos: D husband 37ac54f6-4196-429b-9702-9f77286d88ac, F party d6168ab1-cddf-45f5-8c84-556e6c9556af. 480p clips: E 0e33eae9-5b1d-4093-bb30-57b1733f5590, NYE plops a9a221c6-0d40-4850-ada1-a677429fcc13, NYE CTA ba501628-691f-4519-9241-11078a008e49.
