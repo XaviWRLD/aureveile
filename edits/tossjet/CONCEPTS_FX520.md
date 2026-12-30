@@ -66,3 +66,12 @@ Song: All I Want for Christmas Is You, 152 bpm, lift 50.0 s, big drop 54.9 s on 
 HappyWan jobs: cookie `294b1016-458e-4b36-9b72-00d0fb8c979d`, planes `66e07c46-5eda-4def-bf08-7f2cdc103dfc`, blinds `991b61b7-dbdd-41a6-8e32-7253e2c0ae2c`, wrap hook `5cf75d99-0a72-4f59-b5ad-bbef0b9cac78`, b-roll `c4eada5c-19cb-4f09-a595-7cb4ee3bac44`.
 Lesson: hook image + jet + remote as references (no storyboard sheet) keeps teens looking 17 and the jet near true size.
 Known slips: phone-maker logos in the last cookie jar shot; mug print and son also holding a remote (blinds); jet briefly crosses in front of him (planes); jet close to camera for a moment (wrap).
+
+## Batch 3: "what's going on here?" hooks (30 Dec 2026, ideas only, nothing generated)
+Why: the most-viewed Reels so far opened on an odd scene with an unanswered question (cookie jar 2,823, blinds 1,759). Rule: the first frame raises one question, the jet is the answer, the last shot closes the loop. Jet hidden until about 5 s.
+| # | Hook | First frame | Turn | Last shot |
+|---|---|---|---|---|
+| A | Boy moms, he gets it back when it melts 🧊 | Teen's phone lights up and rings INSIDE a clear block of ice on the counter; his face behind it | Hair dryer on the ice, mom slides the jet over, he flies it | Ice all melted, phone ringing in a puddle, he's outside flying |
+| B | Wives, I talked to him for 20 minutes 😭 | "Husband" asleep on the couch under a blanket, cap over his face; her hand reaches for the cap | Under the cap is a volleyball; back door open, slippers gone | He's flying it at sunset, turns, caught |
+| C | Our whole street just stopped 👀 | Neighbors frozen, all staring up: hose flooding a flower bed, mail carrier mid-step, dog's ball rolling away | Slow pan along the street, shadow crosses the lawn, then the field behind the houses | Dad and teen with the remote, neighbors lined up for a turn |
+A: phone goes in a sealed waterproof pouch, seen in the ice. C: never fly over people or the road; the jet stays over the open field.
