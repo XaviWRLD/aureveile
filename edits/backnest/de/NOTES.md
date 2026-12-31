@@ -13,3 +13,10 @@ Open: RÜCKEN auto-reply (also RUECKEN, RUCKEN), native German check, supplier c
 ## Text style v2 (user, 31 Dec 2026): like the competitor
 Their font is Proxima Nova Semibold (paid). We use Metropolis SemiBold (free, near-identical, `Metropolis-SemiBold.ttf`), white, 5 px black outline, up to 70 px, iPhone emojis on every caption. Emojis: PNGs from iamcal/emoji-data `img-apple-160`, saved in `emoji/` (not in git). Use this style for the German pillow Reels, not Montserrat.
 Build: `python3 build_de.py Metropolis-SemiBold.ttf <song.mp3> <workdir> <1|2|3>`.
+
+## 3-2-1 openings (31 Dec 2026)
+New HappyWan openings: she counts "Drei, zwei, eins" and pulls the blanket on "eins"; the rest of each Reel is unchanged. Build: `build_321.py` -> `BACKNEST_321_*`.
+480p drafts: 1 8466c0cf, 2 b348c6c3, 3 f8d12549 (18 credits). 1080p `{n}t_1080.mp4`: 1 f0a2ad4f-3593-4d5e-bdb2-0314e4630027, 2 d7d0b6a4-2171-4ae7-8f17-5a1e86d68016, 3 62cfe69e-4602-42cf-81e0-f53393c4ad0b (72 credits).
+References: covered photo (a_hook) + wrapped photo (b_pillow) + pillow. No new photos needed.
+Words were up to 0.7 s off the hands in 1 and 3: each word cut out and placed on its lift, pauses played at 2.5-3.5x. Works because nobody's mouth is visible.
+ABBA chorus on the reveal: finished time 3.60 / 3.03 / 3.10 s, in-app song start 0:43.9 / 0:44.5 / 0:44.4.
