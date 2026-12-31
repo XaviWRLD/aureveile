@@ -1,0 +1,11 @@
+# German pillow Reels (31 Dec 2026)
+Rebuilt from three pillow Reels the user sent (blanket off 0-2.2 s, plastic torn and hand press 2.2-4 s, couple swaps pillow 4-6.2 s, close-up, he leans back). New people, rooms, blankets and clothes; German text; comment word RÜCKEN.
+- 1 Berlin Altbau, 50s couple: "Dein Mann hat Rücken? HOL IHM DAS"
+- 2 Bavarian attic room, about 70: "Kann er nicht flach liegen? Schick ihm das"
+- 3 modern row house, 40s: "Dein Mann hat Rücken? Zeig ihm das NICHT"
+"Rücken haben" is everyday German for a bad back. The originals' "now he rests comfortably every night" was left out: AI couple, so no customer result claims.
+Song: ABBA Happy New Year, chorus 47.54 s lands on the 4.0 s cut (in-app start 0:43.5). Beat 0.4535 s. Build: `build_de.py`.
+Photos (Nano Banana 3, 4K): 1a 104b89d6, 1b 2b94b8cc, 1c d554ae15, 1d c097b023; 2a 972cdcc7, 2b_v2 72f78292, 2c f7e02e24, 2d d8f3d5a9; 3a 184567b6, 3b 55fd7b23, 3c_v2 3c7ea8b5, 3d 15cc7eb5. Pillow reference fad28b21.
+HappyWan 1080p: 1h b4eb6a86, 1c d23db6b1, 2h cbf7c2ae, 2c 0941ec39, 3h aca034f8, 3c 8e3561ad. Cost: 28 photos + 40 drafts + 160 finals = 228 credits.
+What worked: one photo per state (covered / wrapped / couple before / couple after) as references; ask for "lips closed" or the man looks like he is snoring.
+Open: RÜCKEN auto-reply (also RUECKEN, RUCKEN), native German check, supplier confirms back use, size and colour (earlier note says gray only for Malta; these show blue).

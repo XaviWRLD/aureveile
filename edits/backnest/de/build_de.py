@@ -1,0 +1,34 @@
+"""German Backnest Reels. ABBA chorus lands on the cut where the blanket hook ends.
+usage (in edits/backnest/de): python3 build_de.py <Montserrat 700.ttf> <song.mp3> <workdir> <1|2|3> [480]"""
+import sys,os
+sys.path.insert(0,os.path.abspath('../../doxie'))
+FONT,SONG,W,K=sys.argv[1:5]; TAG='_480' if '480' in sys.argv[5:] else ''
+sys.argv=[sys.argv[0],FONT,W]
+from build_batch3 import ff,cap,lufs
+B=.4535; DROP=4.0; CH=47.54   # beat, hook end, chorus in the song file
+CTA=[('Kommentiere RÜCKEN',None),('für den Link ','\U0001F447')]
+# segs: (h=hook clip | c=couple clip, in, out, seconds). txt: lines, y, from, to
+R={'1':dict(name='1_Berlin',segs=[('h',0,2.2,4-4*B),('h',2.27,4.65,4*B),('c',0,2.27,5*B),('c',2.36,3.64,3*B),('c',3.7,6.95,7*B)],
+     txt=[([('Dein Mann hat Rücken?',None),('HOL IHM DAS',None)],440,0,4),([('Er schläft jeden Abend',None),('auf dem Sofa ein ','\U0001F634')],1360,4,4+5*B),
+          ([('Also hab ich ihm',None),('dieses Kissen geholt ','\U0001F6CF')],1360,4+5*B,4+10*B),(CTA,398,4+10*B,None)]),
+   '2':dict(name='2_Bayern',segs=[('h',0,2.2,4-4*B),('h',2.27,4.65,4*B),('c',0,2.42,5*B),('c',2.49,3.64,3*B),('c',3.7,7.0,7*B),('c',7.08,11,8*B)],
+     txt=[([('Kann er nicht flach',None),('liegen? Schick ihm das ','\U0001F623')],440,0,4),([('Er schläft jeden Abend',None),('auf dem Sofa ein ','\U0001F634')],1360,4,4+5*B),
+          ([('Also hab ich ihm',None),('dieses Kissen geholt ','\U0001F6CF')],1360,4+5*B,4+10*B),([('Sein Gesicht ','\U0001F979')],380,4+10*B,4+15*B),(CTA,1360,4+15*B,None)]),
+   '3':dict(name='3_Reihenhaus',segs=[('h',0,2.2,4-4*B),('h',2.27,4.65,4*B),('c',0,2.27,5*B),('c',2.36,3.64,3*B),('c',3.7,6.95,7*B)],
+     txt=[([('Dein Mann hat Rücken?',None),('Zeig ihm das NICHT',None)],440,0,4),([('Er schläft ständig',None),('im Sitzen ein ','\U0001F634')],1360,4,4+5*B),
+          ([('Also hab ich ihm',None),('dieses Kissen geholt ','\U0001F6CF')],1360,4+5*B,4+10*B),(CTA,398,4+10*B,None)])}
+if __name__=='__main__':
+    r=R[K]; n=r['name']+TAG; ins=[]; f=''; k=len(r['segs']); t=0
+    for i,(s,a,e,d,*c) in enumerate(r['segs']):
+        d=round((t+d)*30)/30-round(t*30)/30; t+=d; v=(e-a)/d
+        ins+=['-ss',f'{a:.3f}','-t',f'{e-a:.3f}','-i',f'{K}{s}{TAG or "_1080"}.mp4']
+        f+=f'[{i}:v]setpts=(PTS-STARTPTS)/{v:.5f},{c[0] if c else ""}scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,setsar=1,tpad=stop_mode=clone:stop_duration=0.3,trim=duration={d:.5f}[v{i}];[{i}:a]asetpts=PTS-STARTPTS,atempo={v:.5f},aresample=48000,apad,atrim=duration={d:.5f},afade=t=in:d=0.01,afade=t=out:st={d-.02:.4f}:d=0.02[a{i}];'
+    f+=''.join(f'[v{i}][a{i}]' for i in range(k))+f'concat=n={k}:v=1:a=1[b0][a]'
+    for j,(l,y,a,e) in enumerate(r['txt']):
+        cap(f'{n}{j}',l,y); ins+=['-i',f'{W}/{n}{j}.png']; f+=f";[b{j}][{k+j}:v]overlay=enable='between(t,{a-.001:.3f},{(e or 99)-.002:.3f})'[b{j+1}]"
+    m=f'{W}/{n}.mov'; ff(*ins,'-filter_complex',f+f";[b{len(r['txt'])}]format=yuv420p[o]",'-map','[o]','-map','[a]','-c:v','libx264','-crf','17','-preset','veryfast','-threads','4','-c:a','pcm_s16le',m)
+    so=CH-DROP; g=max(-15,min(15,-18-lufs(m)))
+    raw=f'{W}/{n}_s.wav'; ff('-ss',f'{so:.3f}','-t',f'{t:.3f}','-i',SONG,'-ar','48000','-ac','2',raw); sg=-15-lufs(raw)
+    mix=f'{W}/{n}_m.wav'; ff('-i',m,'-i',raw,'-filter_complex',f"[0:a]volume={g:.2f}dB,alimiter=limit=0.7:level=0[c];[1:a]volume={sg:.2f}dB,volume=0.6:enable='lt(t,{DROP-.03})',afade=t=in:d=0.05,afade=t=out:st={t-.5:.3f}:d=0.5[m];[c][m]amix=inputs=2:normalize=0[x]",'-map','[x]',mix)
+    for tag,s in(('Song',mix),('NoMusic',m)):
+        o=f'BACKNEST_DE_{n}_{tag}.mp4'; ff('-i',m,'-i',s,'-map','0:v','-map','1:a','-af',f'volume={-14-lufs(s):.2f}dB,alimiter=limit=0.8:level=0','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',o); print(o,round(t,2),'song from',round(so,2),'LUFS',lufs(o))
