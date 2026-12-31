@@ -4,19 +4,38 @@ import sys,os
 sys.path.insert(0,os.path.abspath('../../doxie'))
 FONT,SONG,W,K=sys.argv[1:5]; TAG='_480' if '480' in sys.argv[5:] else ''
 sys.argv=[sys.argv[0],FONT,W]
-from build_batch3 import ff,cap,lufs
+from build_batch3 import ff,lufs
+from PIL import Image,ImageDraw,ImageFont
+def cap(name,lines,cy,s=70,ST=5,CX=510):
+    """Look of the competitor captions: Metropolis SemiBold (free twin of Proxima Nova), thin black outline, iPhone emojis (emoji/, from iamcal/emoji-data)."""
+    ws=lambda s:.05*s
+    def w(t,e,s): return ImageFont.truetype(FONT,s).getlength(t)+ws(s)*t.count(' ')+2*ST+((round(s*1.02)+.24*s) if e else 0)
+    while max(w(t,e,s) for t,e in lines)>764 and s>56: s-=1
+    F=ImageFont.truetype(FONT,s); lh=round(s*1.1); y=cy-lh*(len(lines)-1)/2
+    o=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(o)
+    for t,e in lines:
+        x=CX-w(t,e,s)/2+ST; words=t.split(' ')
+        for q in (0,1):
+            xx=x
+            for i,wd in enumerate(words):
+                d.text((xx,y+.35*s),wd,font=F,fill='white',stroke_width=0 if q else ST,stroke_fill='black',anchor='ls'); xx+=F.getlength(wd+' ')+ws(s)
+        if e:
+            k=round(s*1.02); im=Image.open(f"emoji/{'-'.join(f'{ord(c):x}' for c in e)}.png").convert('RGBA').resize((k,k),Image.LANCZOS); o.alpha_composite(im,(round(CX+w(t,e,s)/2-ST-k),round(y-k/2)))
+        y+=lh
+    b=o.getchannel('A').getbbox(); print(name,s,b); assert b[0]>=120 and b[2]<=900 and b[1]>=320 and b[3]<=1440
+    o.save(f'{W}/{name}.png')
 B=.4535; DROP=4.0; CH=47.54   # beat, hook end, chorus in the song file
-CTA=[('Kommentiere RÜCKEN',None),('für den Link ','\U0001F447')]
+CTA=[('Kommentiere RÜCKEN','\U0001F4AC'),('für den Link','\U0001F447')]
 # segs: (h=hook clip | c=couple clip, in, out, seconds). txt: lines, y, from, to
 R={'1':dict(name='1_Berlin',segs=[('h',0,2.2,4-4*B),('h',2.27,4.65,4*B),('c',0,2.27,5*B),('c',2.36,3.64,3*B),('c',3.7,6.95,7*B)],
-     txt=[([('Dein Mann hat Rücken?',None),('HOL IHM DAS',None)],440,0,4),([('Er schläft jeden Abend',None),('auf dem Sofa ein ','\U0001F634')],1360,4,4+5*B),
-          ([('Also hab ich ihm',None),('dieses Kissen geholt ','\U0001F6CF')],1360,4+5*B,4+10*B),(CTA,398,4+10*B,None)]),
+     txt=[([('Dein Mann hat Rücken?','\U0001F629'),('HOL IHM DAS','\U0001F381')],440,0,4),([('Er schläft jeden Abend',None),('auf dem Sofa ein','\U0001F634')],1350,4,4+5*B),
+          ([('Also hab ich ihm',None),('dieses Kissen geholt','\U0001F6CF\uFE0F')],1350,4+5*B,4+10*B),(CTA,398,4+10*B,None)]),
    '2':dict(name='2_Bayern',segs=[('h',0,2.2,4-4*B),('h',2.27,4.65,4*B),('c',0,2.42,5*B),('c',2.49,3.64,3*B),('c',3.7,7.0,7*B),('c',7.08,11,8*B)],
-     txt=[([('Kann er nicht flach',None),('liegen? Schick ihm das ','\U0001F623')],440,0,4),([('Er schläft jeden Abend',None),('auf dem Sofa ein ','\U0001F634')],1360,4,4+5*B),
-          ([('Also hab ich ihm',None),('dieses Kissen geholt ','\U0001F6CF')],1360,4+5*B,4+10*B),([('Sein Gesicht ','\U0001F979')],380,4+10*B,4+15*B),(CTA,1360,4+15*B,None)]),
+     txt=[([('Kann er nicht flach',None),('liegen? Schick ihm das','\U0001F623')],440,0,4),([('Er schläft jeden Abend',None),('auf dem Sofa ein','\U0001F634')],1350,4,4+5*B),
+          ([('Also hab ich ihm',None),('dieses Kissen geholt','\U0001F6CF\uFE0F')],1350,4+5*B,4+10*B),([('Sein Gesicht','\U0001F979')],380,4+10*B,4+15*B),(CTA,1350,4+15*B,None)]),
    '3':dict(name='3_Reihenhaus',segs=[('h',0,2.2,4-4*B),('h',2.27,4.65,4*B),('c',0,2.27,5*B),('c',2.36,3.64,3*B),('c',3.7,6.95,7*B)],
-     txt=[([('Dein Mann hat Rücken?',None),('Zeig ihm das NICHT',None)],440,0,4),([('Er schläft ständig',None),('im Sitzen ein ','\U0001F634')],1360,4,4+5*B),
-          ([('Also hab ich ihm',None),('dieses Kissen geholt ','\U0001F6CF')],1360,4+5*B,4+10*B),(CTA,398,4+10*B,None)])}
+     txt=[([('Dein Mann hat Rücken?',None),('Zeig ihm das NICHT','\U0001F92B')],440,0,4),([('Er schläft ständig',None),('im Sitzen ein','\U0001F634')],1350,4,4+5*B),
+          ([('Also hab ich ihm',None),('dieses Kissen geholt','\U0001F6CF\uFE0F')],1350,4+5*B,4+10*B),(CTA,398,4+10*B,None)])}
 if __name__=='__main__':
     r=R[K]; n=r['name']+TAG; ins=[]; f=''; k=len(r['segs']); t=0
     for i,(s,a,e,d,*c) in enumerate(r['segs']):

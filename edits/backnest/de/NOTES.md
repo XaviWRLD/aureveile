@@ -9,3 +9,7 @@ Photos (Nano Banana 3, 4K): 1a 104b89d6, 1b 2b94b8cc, 1c d554ae15, 1d c097b023; 
 HappyWan 1080p: 1h b4eb6a86, 1c d23db6b1, 2h cbf7c2ae, 2c 0941ec39, 3h aca034f8, 3c 8e3561ad. Cost: 28 photos + 40 drafts + 160 finals = 228 credits.
 What worked: one photo per state (covered / wrapped / couple before / couple after) as references; ask for "lips closed" or the man looks like he is snoring.
 Open: RÜCKEN auto-reply (also RUECKEN, RUCKEN), native German check, supplier confirms back use, size and colour (earlier note says gray only for Malta; these show blue).
+
+## Text style v2 (user, 31 Dec 2026): like the competitor
+Their font is Proxima Nova Semibold (paid). We use Metropolis SemiBold (free, near-identical, `Metropolis-SemiBold.ttf`), white, 5 px black outline, up to 70 px, iPhone emojis on every caption. Emojis: PNGs from iamcal/emoji-data `img-apple-160`, saved in `emoji/` (not in git). Use this style for the German pillow Reels, not Montserrat.
+Build: `python3 build_de.py Metropolis-SemiBold.ttf <song.mp3> <workdir> <1|2|3>`.
