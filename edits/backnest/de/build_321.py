@@ -1,6 +1,7 @@
 """German 3-2-1 tease openings for the three pillow Reels: words slid onto the lifts, pauses sped up, ABBA chorus on the reveal.
-usage (in edits/backnest/de): python3 build_321.py Metropolis-SemiBold.ttf <song.mp3> <workdir> <1|2|3>"""
-import os,copy
+usage (in edits/backnest/de): python3 build_321.py Metropolis-SemiBold.ttf <song.mp3> <workdir> <1|2|3> [en]   (en = English voice and text)"""
+import os,copy,sys
+EN='en' in sys.argv
 import build_de as D
 from build_de import ff,B,W,K
 # all times in seconds of the clip {K}t_1080.mp4. v: (from, to, speed) up to the reveal; words: (from, to, new start, gain dB)
@@ -18,14 +19,24 @@ f=''; n=len(T['v'])
 for i,(a,b,s) in enumerate(T['v']+[(T['v'][-1][1],T['end'],(T['end']-T['v'][-1][1])/H)]):
     f+=f'[0:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{s:.5f}[v{i}];'
 f+=''.join(f'[v{i}]' for i in range(n+1))+f'concat=n={n+1}:v=1:a=0,fps=30,tpad=stop_mode=clone:stop_duration=0.3,trim=duration={L:.4f}[v];'
-ch=[(a,b,m(x),g) for a,b,x,g in T['words']]+[(*T['whoosh'],m(T['whoosh'][0]),0)]
-for i,(a,b,o,g) in enumerate(ch): f+=f'[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,volume={g}dB,afade=t=in:d=0.015,afade=t=out:st={b-a-.04:.3f}:d=0.04,adelay={int(o*1000)}:all=1[a{i}];'
+# English words in voice_en/{K}.wav (from, to); they replace the German ones at the same moments
+V={'1':[(.33,.97),(2.43,3.06),(4.80,5.45)],'2':[(.25,.72),(3.94,4.47),(5.80,6.32)],'3':[(.43,.95),(1.91,2.40),(3.36,3.78)]}[K]
+ch=[(a,b,m(x),g,0) for a,b,x,g in T['words']]+[(*T['whoosh'],m(T['whoosh'][0]),0,0)]
+if EN: ch=[(a,b,m(w[2]),(-4,-4,-1)[i],1) for i,((a,b),w) in enumerate(zip(V,T['words']))]+ch[-1:]
+for i,(a,b,o,g,q) in enumerate(ch): f+=f'[{q}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={g}dB,afade=t=in:d=0.015,afade=t=out:st={b-a-.04:.3f}:d=0.04,adelay={int(o*1000)}:all=1[a{i}];'
 f+=f'anoisesrc=r=48000:a=0.002:c=pink:d={L:.3f},aformat=channel_layouts=stereo[z];[z]'+''.join(f'[a{i}]' for i in range(len(ch)))+f'amix=inputs={len(ch)+1}:normalize=0:duration=first[a]'
-p=f'{W}/tease{K}.mov'; ff('-i',src,'-filter_complex',f,'-map','[v]','-map','[a]','-c:v','libx264','-crf','14','-preset','veryfast','-threads','4','-pix_fmt','yuv420p','-c:a','pcm_s16le',p)
-r=copy.deepcopy(D.R[K]); T0=L+4*B
+p=f'{W}/tease{K}{"en" if EN else ""}.mov'; ff('-i',src,*(['-i',f'voice_en/{K}.wav'] if EN else []),'-filter_complex',f,'-map','[v]','-map','[a]','-c:v','libx264','-crf','14','-preset','veryfast','-threads','4','-pix_fmt','yuv420p','-c:a','pcm_s16le',p)
+r=copy.deepcopy(D.R[K]); CN=('Drei...','Zwei...','EINS!')
+if EN:
+    CN=('Three...','Two...','ONE!'); bed='\U0001F6CF\uFE0F'
+    HOOK={'1':[('His back hurts again?','\U0001F629'),('GET HIM THIS','\U0001F381')],'2':[("He can't lie flat?",'\U0001F623'),('Send him this',None)],'3':[('Wives, do NOT show','\U0001F92B'),('him this pillow',None)]}[K]
+    mid=[('He always falls',None),('asleep sitting up','\U0001F634')] if K=='3' else [('He falls asleep on',None),('the couch every night','\U0001F634')]
+    L2=[HOOK,mid,[('So I got him',None),('this pillow',bed)]]+([[('His face','\U0001F979')]] if K=='2' else [])+[[('Comment BACK','\U0001F4AC'),('for the link','\U0001F447')]]
+    assert len(L2)==len(r['txt']); r['txt']=[(a,*b[1:]) for a,b in zip(L2,r['txt'])]
+T0=L+4*B
 r['segs']=[(p,0,L,L)]+[s for s in r['segs'] if not (s[0]=='h' and s[1]==0)]
 sh=lambda x:None if x is None else x-4+T0
 w=[m(x[2]) for x in T['words']]; eye='\U0001F440'
-r['txt']=[(r['txt'][0][0],r['txt'][0][1],0,T0)]+[(l,y,sh(a),sh(e)) for l,y,a,e in r['txt'][1:]]+[([('Drei...',eye)],625,w[0],w[1]-.1,104),([('Zwei...',eye)],625,w[1],w[2]-.1,104),([('EINS!','\U0001F381')],625,w[2],DROP+.35,104)]
+r['txt']=[(r['txt'][0][0],r['txt'][0][1],0,T0)]+[(l,y,sh(a),sh(e)) for l,y,a,e in r['txt'][1:]]+[([(CN[0],eye)],625,w[0],w[1]-.1,104),([(CN[1],eye)],625,w[1],w[2]-.1,104),([(CN[2],'\U0001F381')],625,w[2],DROP+.35,104)]
 print('reveal',DROP,'words',[round(x,2) for x in w],'couple',round(T0,2))
-D.render(r,r['name'],DROP,duck=.35,out='BACKNEST_321',flash=True)
+D.render(r,r['name'],DROP,duck=.35,out='BACKNEST_EN_321' if EN else 'BACKNEST_321',flash=True)

@@ -20,3 +20,8 @@ New HappyWan openings: she counts "Drei, zwei, eins" and pulls the blanket on "e
 References: covered photo (a_hook) + wrapped photo (b_pillow) + pillow. No new photos needed.
 Words were up to 0.7 s off the hands in 1 and 3: each word cut out and placed on its lift, pauses played at 2.5-3.5x. Works because nobody's mouth is visible.
 ABBA chorus on the reveal: finished time 3.60 / 3.03 / 3.10 s, in-app song start 0:43.9 / 0:44.5 / 0:44.4.
+
+## English test versions (1 Jan 2027)
+Same video, song and timing as the German 3-2-1 Reels; only voice and text change: `python3 build_321.py <font> <song> <workdir> <1|2|3> en` -> `BACKNEST_EN_321_*`. Comment word BACK.
+Hooks: 1 "His back hurts again? GET HIM THIS", 2 "He can't lie flat? Send him this", 3 "Wives, do NOT show him this pillow".
+Voices (seed_audio, about 0.4 credits each, wav not in git): 1 Nora 3fd279f4-eacb-42f1-be1c-25b5f7858534, 2 Elena 37702563-0add-4bbd-8d21-0a671e6d47aa, 3 Sienna 2bdd90a0-560b-49d9-940a-8053f47e4ff1. Save as `voice_en/{1,2,3}.wav`.
