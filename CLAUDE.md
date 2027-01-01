@@ -17,6 +17,7 @@
 - Before generating, check the model catalog (Higgsfield `models_explore`) for Nano Banana / the latest photoreal model and use it.
 - Prompt for realism: shot on iPhone, natural imperfect lighting, real skin texture with pores and fine lines, candid unposed moment, slight motion/handheld feel, ordinary real-world setting – avoid "perfect", glossy, studio, model-like looks.
 - If I cannot view a generated result myself, say so and ask the user to check it before building on it.
+- Photos used only to guide a video (never posted) can be 2K (user, 1 Jan 2027): Nano Banana 3 costs 0.75 credits at 2K, 2 at 4K. Anything posted or put on a store stays 4K.
 - Only generate through Higgsfield when the user explicitly asks; otherwise write prompts for the user to run.
 - Video generation (user rule, 22 Nov 2026): NO start-frame images, and NO reference frames taken from earlier videos/Reels (it makes results look like the old ones). Never generate concepts, scenes or looks similar to what was already made – check edits/ (9_reels, premium, scout_reels, native_ads, niche_reels) first.
 
@@ -66,5 +67,6 @@
 - Results 30 Dec 2026 (IG grid screenshot, newest first; post ages unknown, so newer ones may still grow): "Every boy mom NEEDS this instead of more iPad" store aisle 450, same video again 144; "Would your dog try to catch this?" 119; "Wives, hide this from your husband" (box in hands) 122; "Boy moms, guess what's under here" blanket on a pallet 120; "Boy moms, I took his phone today" (view from inside the cookie jar) 2,823; "Wives, do NOT buy your husband this" (dark window blinds) 1,759; "Boy moms, 100 planes..." (paper planes off a deck) 830; "Boy moms, this beats another video game" (cutting orange wrap) 1,234. Read: a story or unusual camera spot beats showing the jet or box first. The aisle Reel shows a Walmart sign and a PS5 next to stacked TossJet boxes: TossJet is NOT sold there, don't post or reuse it.
 
 ## Content
+- Build every Reel concept for Meta's algorithm (user rule, 1 Jan 2027): a first second that stops the scroll, one open question until about 4 s, a second payoff at 8-10 s, an ending that loops into the start, a moment people send to someone, and a story that works on mute. Judge by 3-second views, average watch time and sends per view.
 - Facebook Reels perform best (474k-view winner). Facebook captions: story-style, specific ICP, "Tag them 👇 Link in comments", max 4 Facebook-relevant hashtags (no TikTok tags like #TikTokMadeMeBuyIt).
 - Top ICPs: Raynaud's / always-cold people (keep "comfort product, not a treatment"), gift buyers, dads, dog walkers.
