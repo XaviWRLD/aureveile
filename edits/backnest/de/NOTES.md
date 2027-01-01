@@ -25,3 +25,7 @@ ABBA chorus on the reveal: finished time 3.60 / 3.03 / 3.10 s, in-app song start
 Same video, song and timing as the German 3-2-1 Reels; only voice and text change: `python3 build_321.py <font> <song> <workdir> <1|2|3> en` -> `BACKNEST_EN_321_*`. Comment word BACK.
 Hooks: 1 "His back hurts again? GET HIM THIS", 2 "He can't lie flat? Send him this", 3 "Wives, do NOT show him this pillow".
 Voices (seed_audio, about 0.4 credits each, wav not in git): 1 Nora 3fd279f4-eacb-42f1-be1c-25b5f7858534, 2 Elena 37702563-0add-4bbd-8d21-0a671e6d47aa, 3 Sienna 2bdd90a0-560b-49d9-940a-8053f47e4ff1. Save as `voice_en/{1,2,3}.wav`.
+
+## Couch shot (1 Jan 2027)
+The sofa line now plays over each man asleep on his own living room couch (4 beats), then the cut to the bed carries the pillow line. In both the German and English 3-2-1 builds. Lengths 14.9 / 17.1 / 14.4 s.
+Photos `{n}e_couch.jpg` (couple photo as the only reference): 1 a838d0e8, 2 28949de9, 3 9fa12687. Drafts: e6f17d8f, 8a2ebc9d, a0d9b30f. 1080p `{n}e_1080.mp4`: 1 eeec527f-8c9b-4575-907f-bae627d3f9f9, 2 e506de2b-19e7-4e83-920e-1cf696044ad3, 3 77b6c914-fbcd-4e97-a1ff-22fc993f0ad0. About 51 credits. Snoring raised 13 dB in the edit.

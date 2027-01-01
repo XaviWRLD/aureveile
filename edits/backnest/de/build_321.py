@@ -37,8 +37,9 @@ T0=L+4*B
 r['segs']=[(p,0,L,L)]+[s for s in r['segs'] if not (s[0]=='h' and s[1]==0)]
 sh=lambda x:None if x is None else x-4+T0
 # couch clip (he sleeps on the sofa) carries the sofa line for 4 beats, then the bed scene starts with the pillow line
-CO={'1':(.3,2.3),'2':(.3,2.3),'3':(.6,2.6)}[K]; Q=4*B
-i=next(i for i,s in enumerate(r['segs']) if s[0]=='c'); r['segs'].insert(i,('e',*CO,Q))
+CO={'1':(.2,2.2),'2':(.1,2.1),'3':(.2,2.2)}[K]; Q=4*B
+cp=f'{W}/couch{K}{"en" if EN else ""}.mov'; ff('-i',f'{K}e_1080.mp4','-c:v','copy','-af','volume=13dB,alimiter=limit=0.6:level=0','-c:a','pcm_s16le',cp)   # louder snoring
+i=next(i for i,s in enumerate(r['segs']) if s[0]=='c'); r['segs'].insert(i,(cp,*CO,Q))
 if K=='2': r['segs'][-1]=('c',7.08,10.1,6*B)   # shorter ending keeps it near 17 s
 h,c1,c2,*rest=r['txt']; mv=lambda x:None if x is None else x+Q
 r['txt']=[h,(c1[0],c1[1],4,4+Q),(c2[0],c2[1],4+Q,mv(c2[3]))]+[(l,y,mv(a),mv(e)) for l,y,a,e in rest]
