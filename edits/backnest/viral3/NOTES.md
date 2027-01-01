@@ -13,3 +13,8 @@ Book (user: must be a real book): Pride and Prejudice, out of copyright, own nav
 480p drafts, HappyWan 14 s, 14 credits each: 1 e1f745c8-7a5e-4f0e-88e9-8a27d1884e8c, 2 614bf650-1d0b-4fed-b349-361f6dafee14, 3 f0ceffeb-3883-40a1-9f16-96186a62f64b.
 
 How the matching pairs were made: uncovered photo first, then cover that photo, with ONLY that photo as the reference (adding the old covered photo made it copy the old lump).
+
+Draft check (1 Jan 2027), times in the 480p drafts:
+- 1: pull 3.6-4.1 s, duvet fully off, correct. Only one clear tease lift (1.5-2.2 s), "Two" at about 2.7 s has no lift, feet show from 1.8 s. Ending: the dog gets covered too, so it is missing in the last frame and the loop is not exact.
+- 2: pull 3.4-4.0 s, correct. Ears barely show under the throw, so the "ears pop out" joke is weak. Cat chest fur looks wrinkled in the close-up (5.5-7.4 s).
+- 3: book lands about 3.6 s, cut to the pillow about 4.6 s. Cleanest of the three. Ending drops the book into her lap.
