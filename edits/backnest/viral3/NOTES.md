@@ -18,3 +18,7 @@ Draft check (1 Jan 2027), times in the 480p drafts:
 - 1: pull 3.6-4.1 s, duvet fully off, correct. Only one clear tease lift (1.5-2.2 s), "Two" at about 2.7 s has no lift, feet show from 1.8 s. Ending: the dog gets covered too, so it is missing in the last frame and the loop is not exact.
 - 2: pull 3.4-4.0 s, correct. Ears barely show under the throw, so the "ears pop out" joke is weak. Cat chest fur looks wrinkled in the close-up (5.5-7.4 s).
 - 3: book lands about 3.6 s, cut to the pillow about 4.6 s. Cleanest of the three. Ending drops the book into her lap.
+
+1080p finals (1 Jan 2027, 56 credits each): 1 466f155f-b1c3-4dfc-87e1-2b4bfdba889a, 2 070518a6-90bb-4544-a90b-62d1ab075729, 3 718499fc-4730-4583-8790-6eca14848a6d. All passed the frame check.
+Edit: `build_viral3.py` (videos and songs not in git). Drop on the reveal. In-app song start: 1 Be My Baby 2:07.4, 2 Can Can 1:43.0, 3 Nicole Kidman instrumental 0:40.8.
+1: words moved about 0.5 s later onto the lifts, static pauses cut. English only, because she counts out loud in English.
