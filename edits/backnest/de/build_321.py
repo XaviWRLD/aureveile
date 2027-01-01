@@ -36,6 +36,12 @@ if EN:
 T0=L+4*B
 r['segs']=[(p,0,L,L)]+[s for s in r['segs'] if not (s[0]=='h' and s[1]==0)]
 sh=lambda x:None if x is None else x-4+T0
+# couch clip (he sleeps on the sofa) carries the sofa line for 4 beats, then the bed scene starts with the pillow line
+CO={'1':(.3,2.3),'2':(.3,2.3),'3':(.6,2.6)}[K]; Q=4*B
+i=next(i for i,s in enumerate(r['segs']) if s[0]=='c'); r['segs'].insert(i,('e',*CO,Q))
+if K=='2': r['segs'][-1]=('c',7.08,10.1,6*B)   # shorter ending keeps it near 17 s
+h,c1,c2,*rest=r['txt']; mv=lambda x:None if x is None else x+Q
+r['txt']=[h,(c1[0],c1[1],4,4+Q),(c2[0],c2[1],4+Q,mv(c2[3]))]+[(l,y,mv(a),mv(e)) for l,y,a,e in rest]
 w=[m(x[2]) for x in T['words']]; eye='\U0001F440'
 r['txt']=[(r['txt'][0][0],r['txt'][0][1],0,T0)]+[(l,y,sh(a),sh(e)) for l,y,a,e in r['txt'][1:]]+[([(CN[0],eye)],625,w[0],w[1]-.1,104),([(CN[1],eye)],625,w[1],w[2]-.1,104),([(CN[2],'\U0001F381')],625,w[2],DROP+.35,104)]
 print('reveal',DROP,'words',[round(x,2) for x in w],'couple',round(T0,2))
