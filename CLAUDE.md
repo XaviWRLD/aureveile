@@ -18,6 +18,7 @@
 - Prompt for realism: shot on iPhone, natural imperfect lighting, real skin texture with pores and fine lines, candid unposed moment, slight motion/handheld feel, ordinary real-world setting – avoid "perfect", glossy, studio, model-like looks.
 - If I cannot view a generated result myself, say so and ask the user to check it before building on it.
 - Photos used only to guide a video (never posted) can be 2K (user, 1 Jan 2027): Nano Banana 3 costs 0.75 credits at 2K, 2 at 4K. Anything posted or put on a store stays 4K.
+- Covered/uncovered photo pairs must be physically possible (user, 1 Jan 2027): make the uncovered photo first, then cover that exact photo, so the shape under the blanket matches the body or product in position, length and pose. A blanket that was on top can never end up underneath the person, product or pet after the pull. Check both before sending.
 - Only generate through Higgsfield when the user explicitly asks; otherwise write prompts for the user to run.
 - Video generation (user rule, 22 Nov 2026): NO start-frame images, and NO reference frames taken from earlier videos/Reels (it makes results look like the old ones). Never generate concepts, scenes or looks similar to what was already made – check edits/ (9_reels, premium, scout_reels, native_ads, niche_reels) first.
 
