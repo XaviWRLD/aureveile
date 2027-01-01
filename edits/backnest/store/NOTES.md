@@ -15,4 +15,10 @@
 
 ## Not confirmed / missing before selling
 - Supplier for this exact pillow (photos are AI), size, materials, color, back use, 7-10 day delivery.
-- Impressum, terms, refund and shipping policies (Germany). Payment methods in checkout. Native German read.
+- German withdrawal button (par. 356a BGB, since 19 Jun 2026): turn on self-serve returns and cancellations in Shopify, then mention it in the returns text.
+- VAT number in the Impressum, street number, return address (now Malta), German privacy policy. Payment methods in checkout. Native German and legal read.
+
+## Legal and tracking pages (1 Jan 2027, English + German, linked in the footer)
+- /pages/impressum, /pages/terms, /pages/returns, /pages/track-order (17TRACK, loads on click).
+- Returns: 14 days for everyone, customer pays return shipping, we pay if damaged, faulty or wrong (required by law).
+- They are normal pages: the connection has no right to write Shopify's policy fields, so checkout does not show them until pasted under Settings > Policies.
