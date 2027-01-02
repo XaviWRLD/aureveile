@@ -1,11 +1,11 @@
 # Backnest store (1 Jan 2027)
 
-- Shop: dgpibq-ni.myshopify.com, www.backnestde.shop. Theme: Shrine Pro (live). Store password still on.
+- Shop: dgpibq-ni.myshopify.com, www.backnestde.shop. Theme: Shrine Pro (live). Store password off (2 Jan 2027).
 - Product: /products/backnest-pillow, German at /de/products/backnest-pillow.
-- Prices are fixed per market: Germany EUR 64.95, USA USD 64.95. No compare-at price.
+- Prices are fixed per market (user, 2 Jan 2027): Germany EUR 59.95, USA USD 59.95, no compare-at price. Malta uses the base price, EUR 64.95, which has a compare-at of EUR 100 (not set by us).
 - Shipping: free flat rate in all three markets (Germany, USA, Malta). Checkout uses the market rates, not the delivery profile.
 - Gallery: images named `backnest_de_*` show only in German, `backnest_en_*` only in English, all others always (`snippets/media-language-skip.liquid`). Keep that naming for new images.
-- German browsers go to /de on their first visit, and the visitor's own choice is remembered (`snippets/language-redirect.liquid`).
+- Visitors in Germany (any browser language) and German browsers go to /de on their first visit, with the German price. The visitor's own choice is remembered (`snippets/language-redirect.liquid`, live 2 Jan 2027).
 - Changing an English text in the theme makes its German translation outdated: register the German again (translationsRegister, locale de).
 
 ## Copy (based on Schwartz, Breakthrough Advertising)
