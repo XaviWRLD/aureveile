@@ -22,3 +22,7 @@
 - /pages/impressum, /pages/terms, /pages/returns, /pages/track-order (17TRACK, loads on click).
 - Returns: 14 days for everyone, customer pays return shipping, we pay if damaged, faulty or wrong (required by law).
 - They are normal pages: the connection has no right to write Shopify's policy fields, so checkout does not show them until pasted under Settings > Policies.
+
+## German visitor walk-through (2 Jan 2027)
+- Fixed: cart drawer was partly English, "Auschecken" is now "Zur Kasse", theme's fake cart countdown turned off. The privacy policy is already in German.
+- Open: no "inkl. MwSt." next to the price (depends on VAT status), cart page recommends the same pillow again, checkout not tested, Impressum has no house number.
